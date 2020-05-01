@@ -37,6 +37,8 @@ To incentivise breadth of skills, and make it harder to become a world expert at
 
 I.e. you could immediately raise two separate skills to three just by spending three points, but if you want to immediately raise a skill to 10 before the game starts, it is going to cost you 11 points.
 
+These costs don't apply to IP expenditure when improving skills later in the game, since that already scales the cost by current skill level.
+
 
 Skill List Modifications
 ====
@@ -104,9 +106,6 @@ This skill can be used in two ways:
   * Seduction
   * Persuasion
   * Perform
-
-This skill is intended to replace the defunct Wardrobe & Style.
-
 
 ### Cyberculture (INT)
 
