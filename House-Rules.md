@@ -5,4 +5,4 @@ This page is intended to be a hub for linking to other categories of house rules
 The TMD house rules aren't set in stone.
 As most of them haven't been trialled before, they will probably require testing and discussion before becoming improved or replaced, established or discarded.
 
-* [Skill Modifications](House-Rules:-Skills)
+* [[Skill Modifications|House-Rules:-Skills]]
