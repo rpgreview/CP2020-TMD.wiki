@@ -12,3 +12,8 @@ Cyberpunk 2020 assumes those problems have been solved.
 
 On the other hand, someone from the TMD setting would be fascinated by our small and powerful smartphones, tablets, laptops, gaming consoles, and personal workstations, all connected to a global internet.
 (They do have similar technology, but on the whole, it is more clunky and/or integrated into their elective prostheses.)
+
+Links to the rest of the wiki
+----
+
+[House-Rules][House-Rules]
