@@ -16,4 +16,4 @@ On the other hand, someone from the TMD setting would be fascinated by our small
 Links to the rest of the wiki
 ----
 
-[House-Rules][House-Rules.md]
+[House-Rules](House-Rules)
