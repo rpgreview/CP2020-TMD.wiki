@@ -222,6 +222,14 @@ At GM's discretion you can use Mathematics for the following purposes:
   Eg, normally improving Programming from +4 to +5 would require 40 IP, but with Mathematics at +6, this cost would be reduced to 28 IP (i.e. `4*(10-6/2)`).
 
 
+### Physics
+
+The core rules impose a pre-requisite of `+4` Mathematics.
+That doesn't really make sense because it requires someone to have the equivalent of some undergraduate maths classes before they can begin to learn even basic concepts related to forces, spacetime, quantum mechanics or electromagnetism.
+
+We discard the pre-requisite, noting that actually doing anything useful with Physics is going to involve Difficult skill checks, augmentable with the Mathematics.
+
+
 ### Pick Pocket
 
 It's unclear from the core rules, but this may be used for general sleight-of-hand if desired.
