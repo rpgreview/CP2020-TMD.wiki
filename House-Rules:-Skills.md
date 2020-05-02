@@ -22,7 +22,8 @@ Instead of always basing their starting income on their Special Ability, charact
 
 It is intended to provide more flexibility, and permit multiple characters to have the same Role without stepping on each others' toes.
 
-At GM's discretion, it may also be acceptable to base starting income on an average over two or more Career Skills.
+At GM's discretion, it may also be acceptable to base starting income on an average over two or more Career Skills, rounded down.
+(Although, there probably aren't good reasons for this, since you could just take the maximum out of the skills you are averaging over, and use that one skill for your income calculations instead.)
 
 
 Generalists Preferred
