@@ -5,13 +5,13 @@ Table of Contents
   * [Generalists Preferred](#generalists-preferred)
 * [Skill List Modifications](#skill-list-modifications)
   * [Deleted Skills](#deleted-skills)
-    * Wardrobe and Style
-    * Education & General Knowledge
-    * System Knowledge
-    * Brawl
-    * Fencing
-    * Basic Tech
-    * Cyberdeck Design
+    * [Wardrobe and Style](Wardrobe and Style)
+    * [Education & General Knowledge](Education & General Knowledge)
+    * [System Knowledge](System Knowledge)
+    * [Brawl](Brawl)
+    * [Fencing](Fencing)
+    * [Basic Tech](Basic Tech)
+    * [Cyberdeck Design](Cyberdeck Design)
   * [New Skills](#new-skills)
     * Posing & Making an Entrance (ATT)
     * Cyberculture (INT)
@@ -35,6 +35,11 @@ Table of Contents
     * Nomad
     * Rocker
     * Techie
+
+
+
+
+
 
 
 Less Specialisation
