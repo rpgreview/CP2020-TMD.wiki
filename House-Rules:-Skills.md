@@ -5,9 +5,36 @@ Table of Contents
   * [Generalists Preferred](#generalists-preferred)
 * [Skill List Modifications](#skill-list-modifications)
   * [Deleted Skills](#deleted-skills)
+    * Wardrobe and Style
+    * Education & General Knowledge
+    * System Knowledge
+    * Brawl
+    * Fencing
+    * Basic Tech
+    * Cyberdeck Design
   * [New Skills](#new-skills)
+    * Posing & Making an Entrance (ATT)
+    * Cyberculture (INT)
+    * Law and Criminology (INT)
+    * Literature and Criticism (INT)
+    * Mechanics (TECH)
+    * Plumbing (TECH)
+    * Systems Administration (TECH)
   * [Skill Modifications and Clarifications](#skill-modifications-and-clarifications)
+    * Personal Grooming
+    * Mathematics
+    * Physics
+    * Pick Pocket
   * [Career Skill List Modifications](#career-skill-list-modifications)
+    * Cop
+    * Corporate
+    * Fixer
+    * Media
+    * Med Tech
+    * Netrunner
+    * Nomad
+    * Rocker
+    * Techie
 
 
 Less Specialisation
