@@ -6,40 +6,35 @@ Table of Contents
 * [Skill List Modifications](#skill-list-modifications)
   * [Deleted Skills](#deleted-skills)
     * [Wardrobe and Style](#wardrobe-and-style)
-    * [Education & General Knowledge](#education-&-general-knowledge)
+    * [Education & General Knowledge](#education--general-knowledge)
     * [System Knowledge](#system-knowledge)
     * [Brawl](#brawl)
     * [Fencing](#fencing)
     * [Basic Tech](#basic-tech)
     * [Cyberdeck Design](#cyberdeck-design)
   * [New Skills](#new-skills)
-    * Posing & Making an Entrance (ATT)
-    * Cyberculture (INT)
-    * Law and Criminology (INT)
-    * Literature and Criticism (INT)
-    * Mechanics (TECH)
-    * Plumbing (TECH)
-    * Systems Administration (TECH)
+    * [Posing & Making an Entrance (ATT)](#posing--making-an-entrance-att)
+    * [Cyberculture (INT)](#cyberculture-int)
+    * [Law & Criminology (INT)](#law--criminology-int)
+    * [Literature & Criticism (INT)](#literature--criticism-int)
+    * [Mechanics (TECH)](#mechanics-tech)
+    * [Plumbing (TECH)](#plumbing-tech)
+    * [Systems Administration (TECH)](#systems-administration-tech)
   * [Skill Modifications and Clarifications](#skill-modifications-and-clarifications)
-    * Personal Grooming
-    * Mathematics
-    * Physics
-    * Pick Pocket
+    * [Personal Grooming](#personal-grooming)
+    * [Mathematics](#mathematics)
+    * [Physics](#physics)
+    * [Pick Pocket](#pick-pocket)
   * [Career Skill List Modifications](#career-skill-list-modifications)
-    * Cop
-    * Corporate
-    * Fixer
-    * Media
-    * Med Tech
-    * Netrunner
-    * Nomad
-    * Rocker
-    * Techie
-
-
-
-
-
+    * [Cop](#cop)
+    * [Corporate](#corporate)
+    * [Fixer](#fixer)
+    * [Media](#media)
+    * [Med Tech](#med-tech)
+    * [Netrunner](#netrunner)
+    * [Nomad](#nomad)
+    * [Rocker](#rocker)
+    * [Techie](#techie)
 
 
 Less Specialisation
@@ -156,7 +151,7 @@ This skill provides you with knowledge about where to go in the Net to find the 
 * At +10, you are skilled with employing a variety of untraceable online personae to get into where you want and to get what you want once you're in.
 
 
-### Law and Criminology (INT)
+### Law & Criminology (INT)
 
 This skill provides knowledge of jurisprudence, legislation, contracts, precedents, etc; and techniques of criminal prosecution, defence, and rehabilitation.
 
@@ -168,7 +163,7 @@ This skill provides knowledge of jurisprudence, legislation, contracts, preceden
 * At +10, you may be a justice in the supreme court, or a world-recognised legal scholar.
 
 
-### Literature and Criticism (INT)
+### Literature & Criticism (INT)
 
 You have been exposed to texts in written fiction, poetry, performance arts, and cinema.
 This has provided familiarity with established works, and an understanding of what makes a work original, compelling or skilful.
