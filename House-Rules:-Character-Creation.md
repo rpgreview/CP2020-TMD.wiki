@@ -60,6 +60,25 @@ Humanity Costs are modified by COOL like so:
 * 10:   0.5x
 
 
+### Bigger Slower Tanks
+
+In the default rules, your `REF` is reduced according to the amount of armour you are wearing.
+By this reckoning, the most heavily armoured characters also need the highest REF;
+there is no regard for the character's physical size.
+
+We will modify Encumberance Values (EV) according to Body Type:
+
+* 1:    2x
+* 2-3:  1.5x
+* 4-7:  1x
+* 8-9:  0.75x
+* 10:   0.5x
+* 11+:  0.25x
+
+Furthermore, rather than calculating Effective REF as `REF - EV`, we will use `REF x (10-EV)/10`, i.e. REF is scaled rather than simply subtracted.
+Thus a character with low REF can still wear a significant amount of Armour, whereas a character specialising in high REF may prefer to eschew armour.
+
+
 ### Everyone is born 100 percent human
 
 The default rules encourage maximising EMP whenever you want to play heavily cyberred characters [1].
