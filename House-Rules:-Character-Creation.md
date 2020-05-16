@@ -81,7 +81,7 @@ Thus a character with low REF can still wear a significant amount of Armour, whe
 
 ### Everyone is born 100 percent human
 
-The default rules encourage maximising EMP whenever you want to play heavily cyberred characters [1].
+The default rules encourage maximising EMP whenever you want to play heavily cyberred characters [[1]].
 
 [1]: https://forum.rpg.net/index.php?threads/cyberpunk-reduced-humanity-cost-for-cyberware-in-cyberpunk-2020.588355/
 
