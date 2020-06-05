@@ -8,3 +8,4 @@ As most of them haven't been trialled before, they will probably require testing
 * [[Character Creation|House-Rules:-Character-Creation]]
 * [[Skill Modifications|House-Rules:-Skills]]
 * [[Friday Night Firefight|House-Rules:-Friday-Night-Firefight]]
+* [[Netrunner|House-Rules:-Netrunner]]
