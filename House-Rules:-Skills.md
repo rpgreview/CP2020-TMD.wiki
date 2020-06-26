@@ -284,6 +284,7 @@ Career Skill List Modifications
 ----
 
 In light of the above skill changes, some modifications need to be made to the Career Skills listed for each Role.
+Some Roles also have additional Career Skills available, in addition to those suggested in the core rules.
 
 ### Cop
 
@@ -296,6 +297,7 @@ In light of the above skill changes, some modifications need to be made to the C
 * Law & Criminology
 * Martial Arts
 * Melee
+* Shadow/Track
 * Streetwise
 
 ### Corporate
@@ -320,14 +322,20 @@ In light of the above skill changes, some modifications need to be made to the C
 * Intimidate
 * Martial Arts
 * Melee
-* Persuasion
+* Persuasion & Fast Talk
+* Gamble
 * Pick Lock
 * Pick Pocket
+* Stealth
+* Hide/Evade
 
 ### Media
 
 * **Credibility**
 * Awareness/Notice
+* Personal Grooming
+* Posing & Making an Entrance
+* Perform
 * Composition
 * Human Perception
 * Interview
@@ -336,6 +344,7 @@ In light of the above skill changes, some modifications need to be made to the C
 * Photo & Film
 * Social
 * Streetwise
+* Shadow/Track
 
 ### Med Tech
 
@@ -366,6 +375,7 @@ In light of the above skill changes, some modifications need to be made to the C
 ### Nomad
 
 * **Family**
+* Archery
 * Athletics
 * Awareness/Notice
 * Drive
@@ -375,6 +385,8 @@ In light of the above skill changes, some modifications need to be made to the C
 * Melee
 * Rifle
 * Wilderness Survival
+* Operate Heavy Machinery
+* Motorbike
 
 ### Rocker
 
@@ -382,12 +394,35 @@ In light of the above skill changes, some modifications need to be made to the C
 * Awareness/Notice
 * Composition
 * Martial Arts
-* Perform
 * Persuasion
 * Play Instrument
+* Personal Grooming
 * Posing & Making an Entrance
 * Seduction
 * Streetwise
+* Literature & Criticism
+* Pick Pocket
+
+### Solo
+
+* **Combat Sense**
+* Athletics
+* Dodge/Escape
+* Martial Arts
+* Melee
+* Archery
+* Handgun
+* Heavy Weapons
+* Rifle
+* Submachinegun
+* Demolitions
+* Driving
+* First Aid
+* Stealth
+* Weapons Tech
+* Intimidate
+* Resist Torture/Drugs
+* Wilderness Survival
 
 ### Techie
 
@@ -395,15 +430,16 @@ In light of the above skill changes, some modifications need to be made to the C
 * Awareness/Notice
 * Chemistry
 * Mathematics
+* Operate Heavy Machinery
 * Physics
 * Programming
-* Any four of the following:
-  * Aero Tech
-  * AV Tech
-  * CyberTech
-  * Electronics
-  * Electronic Security
-  * Gyro Tech
-  * Mechanics
-  * Plumbing
-  * Weaponsmith
+* Aero Tech
+* AV Tech
+* CyberTech
+* Demolitions
+* Electronics
+* Electronic Security
+* Gyro Tech
+* Mechanics
+* Plumbing
+* Weaponsmith
