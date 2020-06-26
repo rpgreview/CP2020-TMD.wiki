@@ -280,6 +280,31 @@ We discard the pre-requisite, noting that actually doing anything useful with Ph
 It's unclear from the core rules, but this may be used for general sleight-of-hand if desired.
 
 
+### Special Abilities vs Generic Skills
+
+Some exclusive Special Abilities seem to overlap with other skills which are available to every role.
+Eg, what is the difference between Authority and Intimidate, or Streetdeal and Streetwise?
+
+We note that Cops do _not_ have Intimidate as a career skill, and likewise Fixers do not have Steetwise.
+From this we can infer that some Special Abilities strictly _supersede_ similar skills which are available to all roles.
+
+In particular:
+
+* Authority > Intimidate
+* Combat Sense > Awareness/Notice
+* Medical Tech > First Aid
+* Streetdeal > Streetwise
+
+If you have the Special Ability, the superseded skill is completely redundant, so you should avoid spending pickup skills on it.
+Furthermore, using a Special Ability gives a -5 to Difficulty compared to equivalent use of the superseded skill.
+
+Note the implication that, with these house rules, Solos _do not_ simply add their Combat Sense to all Awareness rolls.
+Solos instead base their Awareness/Notice rolls purely on INT + Combat Sense, with a -5 to Difficulty.
+
+Certainly Special Abilities can also provide other benefits _in addition to_ superseding generic skills.
+Eg, Combat Sense still provides a bonus to Initiative, and Authority can be used to quickly and freely obtain whatever information "the system" has on record about someone.
+
+
 Career Skill List Modifications
 ----
 
