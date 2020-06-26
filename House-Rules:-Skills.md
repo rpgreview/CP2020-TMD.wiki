@@ -280,6 +280,12 @@ We discard the pre-requisite, noting that actually doing anything useful with Ph
 It's unclear from the core rules, but this may be used for general sleight-of-hand if desired.
 
 
+### Stealth
+
+The core rules assign this a cost multiplier of 2x.
+We'll make this 1x, but expect modifiers depending on environmental conditions such as light, noise, cover, and camouflage.
+
+
 ### Special Abilities vs Generic Skills
 
 Some exclusive Special Abilities seem to overlap with other skills which are available to every role.
