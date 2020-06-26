@@ -22,6 +22,7 @@ Table of Contents
     * [Systems Administration (TECH)](#systems-administration-tech)
   * [Skill Modifications and Clarifications](#skill-modifications-and-clarifications)
     * [Personal Grooming](#personal-grooming)
+    * [Human Perception](#human-perception)
     * [Mathematics](#mathematics)
     * [Physics](#physics)
     * [Pick Pocket](#pick-pocket)
@@ -230,6 +231,22 @@ Every 5 points on the roll (round down) gives +1 to ATTR for eight hours.
 This effect may be debuffed in the expected ways: if your hair, makeup and
 clothes are damaged or soiled through the course of (mis)adventure, it will
 erode the buff proportionally, (possibly even resulting in negative modifiers).
+
+
+### Human Perception
+
+Something seems ... off ... about people with lots of cyberware.
+To someone with high EMP who is also skilled in studying nuances of body language, it is possible to get a "vibe" about how cyberred up someone is.
+
+The score obtained on an EMP + Human Perception roll can give an indication of how much Humanity someone has left:
+
+* 1-4: No information.
+* 5-9: Categorise as either "kinda normalish" or "heavily cyberred".
+* 10-14: Categorise as "light", "medium", or "heavy".
+* 15-19: Get a ballpark figure in the brackets 0-20, 21-40, 41-60, 61-80, 81-100.
+* 20-24: Narrow it down to the brackets 0-10, 11-20, 21-30, ..., 91-100.
+* 25-29: 0-5, 6-10, 11-15, ..., 91-95, 96-100.
+* 30+: You got it pretty spot on.
 
 
 ### Mathematics
