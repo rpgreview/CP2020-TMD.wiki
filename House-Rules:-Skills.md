@@ -14,6 +14,7 @@ Table of Contents
     * [Cyberdeck Design](#cyberdeck-design)
   * [New Skills](#new-skills)
     * [Posing & Making an Entrance (ATT)](#posing--making-an-entrance-att)
+    * [Animal Handling & Training (EMP)](#animal-handling--training-emp)
     * [Cyberculture (INT)](#cyberculture-int)
     * [Law & Criminology (INT)](#law--criminology-int)
     * [Literature & Criticism (INT)](#literature--criticism-int)
@@ -135,6 +136,15 @@ This skill can be used in two ways:
   * Seduction
   * Persuasion
   * Perform
+
+### Animal Handling & Training (EMP)
+
+Provides skill in anticipating and modifying animal behaviour.
+
+* At +1, you can feed a friendly dog without it attacking you.
+* At +3, you can calm a jumpy horse.
+* At +7, you can befriend a hungry tiger.
+* At +10, you can herd cats.
 
 ### Cyberculture (INT)
 
