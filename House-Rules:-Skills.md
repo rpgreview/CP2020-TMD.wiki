@@ -347,6 +347,7 @@ Some Roles also have additional Career Skills available, in addition to those su
 * Accounting
 * Awareness/Notice
 * Human Perception
+* Law & Criminology
 * Library Search
 * Personal Grooming
 * Persuasion
