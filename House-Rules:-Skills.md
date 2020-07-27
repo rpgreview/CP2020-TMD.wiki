@@ -449,24 +449,27 @@ Some Roles also have additional Career Skills available, in addition to those su
 ### Solo
 
 * **Combat Sense**
-* Athletics
-* Dodge/Escape
-* Martial Arts
-* Melee
-* Archery
-* Handgun
-* Heavy Weapons
-* Rifle
-* Submachinegun
-* Demolitions
-* Driving
-* First Aid
-* Stealth
-* Weapons Tech
+* Endurance
 * Intimidate
 * Resist Torture/Drugs
+* Hide/Evade
 * Shadow/Track
 * Wilderness Survival
+* Archery
+* Athletics
+* Dodge/Escape
+* Driving
+* Handgun
+* Heavy Weapons
+* Martial Arts
+* Melee
+* Rifle
+* Stealth
+* Submachinegun
+* CyberTech
+* Demolitions
+* First Aid
+* Weapons Tech
 
 ### Techie
 
