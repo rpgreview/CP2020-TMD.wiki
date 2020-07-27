@@ -36,6 +36,7 @@ Table of Contents
     * [Netrunner](#netrunner)
     * [Nomad](#nomad)
     * [Rocker](#rocker)
+    * [Solo](#solo)
     * [Techie](#techie)
 
 
@@ -464,6 +465,7 @@ Some Roles also have additional Career Skills available, in addition to those su
 * Weapons Tech
 * Intimidate
 * Resist Torture/Drugs
+* Shadow/Track
 * Wilderness Survival
 
 ### Techie
