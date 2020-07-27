@@ -3,6 +3,7 @@ Table of Contents
 * [Who you are playing](#who-you-are-playing)
 * [Stat Modifications](#stat-modifications)
   * [Be Cool](#be-cool)
+  * [Bigger Slower Tanks](#bigger-slower-tanks)
   * [Everyone is born 100 percent human](#everyone-is-born-100-percent-human)
 * [Character Points](#character-points)
   * [Random Superhuman](#random-superhuman)
