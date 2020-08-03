@@ -60,6 +60,7 @@ Misc:
 * Guitar
 * Amp
 * Digital Recoding Studio
+* Lifestyle: 2BR apt near CBD
 
 ### Cybergear (Base Humanity Cost in brackets)
 
