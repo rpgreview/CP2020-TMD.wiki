@@ -1,5 +1,5 @@
 Player Characters
 ====
 
-* [Hemi the Solo](./Characters/Hemi)
-* [Mai-Lan Nguyen the Rocker](./Characters/Mai-Lan_Nguyen)
+* [Hemi the Solo](Hemi)
+* [Mai-Lan Nguyen the Rocker](Mai-Lan_Nguyen)
