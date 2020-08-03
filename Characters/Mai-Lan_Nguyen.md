@@ -1,0 +1,116 @@
+Nguyễn Mai-Lan
+====
+
+| **Role**          | Rocker     |
+| **Age**           | 21         |
+| **Ethnic origin** | Vietnamese |
+| **Gender**        | F          |
+
+| INT  5      | REF   9   | TECH 8  | COOL  6 |
+| ATTR 7      | LUCK  9   | MA   6  | BODY  7 |
+| EMP  9 (4)  | Run  17   | Leap 4  | Lift 70 |
+
+| **Skills**                  | **Stat** | **Rank**  | **Total** |
+| ----                        | ----     | ---:      | ---:      |
+| Charismatic Leadership      | EMP      | 7         | 11        |
+| Swimming                    | BODY     | 1         | 7         |
+| Personal Grooming           | ATTR     | 5         | 12        |
+| Posing & Making an Entrance | ATTR     | 4         | 11        |
+| Intimidate                  | COOL     | 1         | 7         |
+| Animal Handling             | EMP      | 1         | 5         |
+| Human Perception            | EMP      | 3         | 7         |
+| Persuasion                  | EMP      | 5         | 9         |
+| Seduction                   | EMP      | 4         | 8         |
+| Social                      | EMP      | 3         | 7         |
+| Streetwise                  | EMP      | 4         | 8         |
+| Awareness/Notice            | INT      | 6         | 11 (13)   |
+| Composition                 | INT      | 5         | 10        |
+| Cyberculture                | INT      | 2         | 7         |
+| Hide/Evade                  | INT      | 2         | 7         |
+| Know Language: Cantonese    | INT      | 1         | 6         |
+| Know Language: French       | INT      | 1         | 6         |
+| Law & Criminology           | INT      | 1         | 6         |
+| Literature & Criticism      | INT      | 3         | 8         |
+| Athletics                   | REF      | 2         | 11        |
+| Dance                       | REF      | 2         | 11        |
+| Driving                     | REF      | 1         | 10        |
+| Handgun                     | REF      | 2         | 11        |
+| Martial Arts (Tae Kwon Do)  | REF      | 3         | 12        |
+| Motorcycle                  | REF      | 3         | 12        |
+| Stealth                     | REF      | 2         | 11        |
+| Pick Pocket                 | TECH     | 3         | 11        |
+| Play Instrument             | TECH     | 6         | 14        |
+
+
+Gear
+----
+
+### Equipment
+
+Armour:
+* Kevlar Jacket (Light)
+
+Weapons:
+* BudgetArms C-13 w/ Holster
+
+Misc:
+* Clothes
+* Motorcycle
+* Laptop
+* Guitar
+* Amp
+* Digital Recoding Studio
+
+### Cybergear (Base Humanity Cost in brackets)
+
+Fashionware (3):
+* Light Tattoos (Arms) x2
+* Tech Hair
+
+Implants (2D6 + 0.5):
+* Adrenal Booster
+* Contraceptive
+
+Cyberoptics x2 (4D6+6):
+* Anti Dazzle
+* Color Shift
+* Image Enhancement
+* Low Light
+
+Cyberweapons (3D6+1):
+* Wolvers
+
+| **Humanity Loss (Raw)**     | 44.5  |
+| **Humanity Loss (Scaled)**  | 44.5  |
+| **Humanity Remaining**      | 55.5  |
+
+Lifepath
+----
+
+Mai-Lan (never "Mai"!) grew up in north-west Heywood.
+A little too close to the growing Combat Zone, her once-upscale neighbourhood is now decaying and infested by gangs.
+
+She is the 3rd of four daughters; parents and sisters are all as okay as anyone can be these days.
+Her relationship with her sisters is varied: liked by one sister, disliked by the next, and hero-worshipped by youngest sister.
+She has an elderly grandmother whom she adores and is adored by, and who is the only person who can control her.
+She always wears her grandmother's gifted family necklace, and is very protective of it.
+
+Mai-Lan values her family and friends — for everyone else, she suggests nuking from orbit and let the cockroaches take over.
+Her rebellious, anti-social and impulsive personality has gotten her in trouble more than once.
+
+She grew up hero-worshiping a major pink-rock star, and decided she wanted to get into the music scene.
+She dresses in skimpy tops and mini-skirts, and has short spiky hair and several tattoos.
+
+With the help of her local gang, by 18, she was working regularly in the low-level corporate clubs as a musician.
+During that first year, she was sexually assaulted by one of the patrons, and blinded him in one eye during the dispute.
+Nothing ever happened as the guy was too scared to do anything about it.
+He says he was planning to get some cyberoptics put in that eye anyway, but when Mai-Lan offered to poke out his other eye too, he nervously declined.
+
+At 19, she found a boyfriend.
+He was 24, in corporate management, and is rather intellectual and staid, but they are happy and still together.
+She did humiliate and thus piss off his former girlfriend, who is also a corporate exec, but hey, what is she going to do about it?
+The ex tried to start a smear campaign, but it didn't work — she doesn't have enough friends!
+
+She is now 21, and is regularly performing in the big clubs, making around $2000 per month.
+As a result, she has started cutting ties with the gang that got her the start in the industry.
+She is now avoiding the gang, and so nothing yet has happened.
