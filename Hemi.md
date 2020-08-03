@@ -69,9 +69,9 @@ Implants (3D6 + 2):
 * Opti Shields, H.L: 1d6+2 book Chr 1
 * Subdermal armour sp 18 H.L. Book CP2020 1,200eb
 
-| **Humanity Cost (Raw)**     | 19  |
-| **Humanity Cost (Scaled)**  | 14  |
-| **Humanity Remaining**      | 86  |
+| **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
+| ----                    | ----                        | ----                    |
+| 19                      | 14                          | 86                      |
 
 Lifepath
 ----

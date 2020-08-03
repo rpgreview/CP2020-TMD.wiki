@@ -89,6 +89,10 @@ Cyberweapons (3D6+1):
 | **Humanity Loss (Scaled)**  | 44.5  |
 | **Humanity Remaining**      | 55.5  |
 
+| **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
+| ----                    | ----                        | ----                    |
+| 44.5                    | 44.5                        | 55.5                    |
+
 Lifepath
 ----
 
