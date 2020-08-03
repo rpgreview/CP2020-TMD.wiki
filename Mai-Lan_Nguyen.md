@@ -1,14 +1,18 @@
 Nguyễn Mai-Lan
 ====
 
-| **Role**          | Rocker     |
-| **Age**           | 21         |
-| **Ethnic origin** | Vietnamese |
-| **Gender**        | F          |
+| **Role**  | **Age** | **Ethnic origin** | **Gender**  |
+| ----      | ----    | ----              | ----        |
+| Rocker    | 21      | Vietnamese        | F           |
 
-| INT  5      | REF   9   | TECH 8  | COOL  6 |
-| ATTR 7      | LUCK  9   | MA   6  | BODY  7 |
-| EMP  9 (4)  | Run  17   | Leap 4  | Lift 70 |
+| **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
+| ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
+| 7        | 6        | 7        | 9 (4)   | 5       | 9       | 8        | 9        | 6        |
+
+Derived Stats:
+* Run 18
+* Leap 4
+* Lift 70
 
 | **Skills**                  | **Stat** | **Rank**  | **Total** |
 | ----                        | ----     | ---:      | ---:      |

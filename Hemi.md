@@ -1,14 +1,18 @@
 Hemi
 ====
 
-| Role            | Solo    |
-| Age             | 28      |
-| Ethnic origin   | Tongan  |
-| Gender          | Male    |
+| **Role**  | **Age** | **Ethnic origin** | **Gender**  |
+| ----      | ----    | ----              | ----        |
+| Solo      | 28      | Tongan            | Male        |
 
-| BODY 8    | EMP 5 (4)   | TECH 2    |
-| COOL 9    | INT 2       | LUCK 9    |
-| ATTR 1    | REF 9       | MOVE 8    |
+| **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
+| ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
+| 8        | 9        | 1        | 5 (4)   | 2       | 9       | 2        | 9        | 8        |
+
+Derived Stats:
+* Run 24
+* Leap 6
+* Lift 80
 
 | **Skills**            | **Stat** | **Rank**  | **Total** |
 | ----                  | ----     | ---:      | ---:      |
