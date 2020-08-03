@@ -85,10 +85,6 @@ Cyberoptics x2 (4D6+6):
 Cyberweapons (3D6+1):
 * Wolvers
 
-| **Humanity Loss (Raw)**     | 44.5  |
-| **Humanity Loss (Scaled)**  | 44.5  |
-| **Humanity Remaining**      | 55.5  |
-
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
 | 44.5                    | 44.5                        | 55.5                    |
