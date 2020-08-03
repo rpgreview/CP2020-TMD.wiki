@@ -1,0 +1,85 @@
+Hemi
+====
+
+| Role            | Solo    |
+| Age             | 28      |
+| Ethnic origin   | Tongan  |
+| Gender          | Male    |
+
+| BODY 8    | EMP 5 (4)   | TECH 2    |
+| COOL 9    | INT 2       | LUCK 9    |
+| ATTR 1    | REF 9       | MOVE 8    |
+
+| **Skills**            | **Stat** | **Rank**  | **Total** |
+| ----                  | ----     | ---:      | ---:      |
+| Combat Sense          | INT      | 9         | 11        |
+| Endurance             | BODY     | 4         | 12        |
+| Intimidate            | COOL     | 2         | 11        |
+| Resist Torture/Drugs  | COOL     | 2         | 11        |
+| Hide/Evade            | INT      | 2         | 4         |
+| Language: Tongan      | INT      | 7         | 9         |
+| Shadow/Track          | INT      | 2         | 4         |
+| Athletics             | REF      | 2         | 11        |
+| Dodge & Escape        | REF      | 2         | 11        |
+| Handgun               | REF      | 6         | 15 (17)   |
+| Heavy Weapons         | REF      | 2         | 11 (13)   |
+| Martial Arts (BJJ)    | REF      | 8         | 17        |
+| Melee                 | REF      | 2         | 11        |
+| Motorcycle            | REF      | 7         | 16 (18)   |
+| Rifle                 | REF      | 4         | 13 (15)   |
+| Stealth               | REF      | 2         | 11        |
+| SMG                   | REF      | 2         | 11 (13)   |
+| CyberTech             | TECH     | 2         | 4         |
+| First Aid             | TECH     | 3         | 5         |
+| Weapons Tech          | TECH     | 2         | 4         |
+
+
+Gear
+----
+
+### Weapons (all wpns from blackhands streat wpns)
+
+* Kendachi Monowhip: 350eb MEL 0 J P 206 NA ST 1-3M
+* Federated Arms: 454 DA "Super Chlef”: 375eb P 0 J P 406+3 (.454) 5 1 VR 50M, smart linked
+* Kalashnikov A-BO Heavy Assault Rifle: 550eb RIF -1 N E 606+2 (7.62MM> 35 3/25 ST 400M, smart linked
+
+### Bike
+
+Harley-Davidson Thunderchief worth 5040 pg 20 chr book 1 Vehicle Link.
+Is a Hog, fully cyber-capable, will run on Chooh2 or hydro fuels SDP 35, unarmoured. 
+Cruising range 600km.
+
+### Lifestyle
+
+Has a 3BR apt near the CBD, close to bands/bars and public transport.
+
+### Cyberwear (Base Humanity Costs in parentheses)
+
+Neuralware (2D6 + 1D6/2 + 5):
+* Speedware (Sanderistan) +3 inti 5Turns H.L. 1d6/2 Book CP2020 1600eb
+* Smartgun Link
+* Vehicle Link
+* Interface Plugs
+
+Implants (3D6 + 2):
+* Opti Shields, H.L: 1d6+2 book Chr 1
+* Subdermal armour sp 18 H.L. Book CP2020 1,200eb
+
+| **Humanity Cost (Raw)**     | 19  |
+| **Humanity Cost (Scaled)**  | 14  |
+| **Humanity Remaining**      | 86  |
+
+Lifepath
+----
+
+* He comes from a Tongan only crime family, his mother got to uppity and Hemi’s father sold her.
+* Hemi has tinted hair which he loves but it looks shocking.
+* He is covered in traditional tattoos and ritual scares and yet somehow has a girlfriend (emili) in the corporate zone he lives in thanks to his father’s money. Note Emili’s friends and family hate Hemi.
+* Hemi’s personality is Stable and Serious.
+* He values no one
+* Hemi values his word
+* Hemi thinks people are tools to be used and discarded when they have served their purpose
+* Hemi enjoys participating in UFC/MMA competitions
+* he has a martial arts instructor sensei who I guess would be involved in the fight circuit
+* And probaly a promotor
+* street type might respect him but see him as a bit of a pretty boy
