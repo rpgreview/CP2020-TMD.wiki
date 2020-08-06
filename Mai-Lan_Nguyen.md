@@ -7,7 +7,7 @@ Nguyễn Mai-Lan
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 7        | 6        | 7        | 9 (4)   | 5       | 9       | 8        | 9        | 6        |
+| 7        | 6        | 7        | 9 (5)   | 5       | 9       | 8        | 9        | 6        |
 
 Derived Stats:
 * Run 18
@@ -16,17 +16,17 @@ Derived Stats:
 
 | **Skills**                  | **Stat** | **Rank**  | **Total** |
 | ----                        | ----     | ---:      | ---:      |
-| Charismatic Leadership      | EMP      | 7         | 11        |
+| Charismatic Leadership      | EMP      | 8         | 13        |
 | Swimming                    | BODY     | 1         | 7         |
-| Personal Grooming           | ATTR     | 5         | 12        |
+| Personal Grooming           | ATTR     | 4         | 11        |
 | Posing & Making an Entrance | ATTR     | 4         | 11        |
 | Intimidate                  | COOL     | 1         | 7         |
-| Animal Handling             | EMP      | 1         | 5         |
-| Human Perception            | EMP      | 3         | 7         |
-| Persuasion                  | EMP      | 5         | 9         |
-| Seduction                   | EMP      | 4         | 8         |
-| Social                      | EMP      | 3         | 7         |
-| Streetwise                  | EMP      | 4         | 8         |
+| Animal Handling             | EMP      | 1         | 6         |
+| Human Perception            | EMP      | 3         | 8         |
+| Persuasion                  | EMP      | 5         | 10        |
+| Seduction                   | EMP      | 4         | 9         |
+| Social                      | EMP      | 3         | 8         |
+| Streetwise                  | EMP      | 4         | 9         |
 | Awareness/Notice            | INT      | 6         | 11 (13)   |
 | Composition                 | INT      | 5         | 10        |
 | Cyberculture                | INT      | 2         | 7         |
@@ -43,7 +43,7 @@ Derived Stats:
 | Motorcycle                  | REF      | 3         | 12        |
 | Stealth                     | REF      | 2         | 11        |
 | Pick Pocket                 | TECH     | 3         | 11        |
-| Play Instrument             | TECH     | 6         | 14        |
+| Play Instrument             | TECH     | 5         | 13        |
 
 
 Gear
@@ -70,7 +70,6 @@ Misc:
 
 Fashionware (3):
 * Light Tattoos (Arms) x2
-* Tech Hair
 
 Implants (2D6 + 0.5):
 * Adrenal Booster
@@ -87,7 +86,7 @@ Cyberweapons (3D6+1):
 
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
-| 44.5                    | 44.5                        | 55.5                    |
+| 43.5                    | 43.5                        | 56.5                    |
 
 Lifepath
 ----
