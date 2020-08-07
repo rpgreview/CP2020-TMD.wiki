@@ -21,12 +21,12 @@ Derived Stats:
 | Personal Grooming           | ATTR     | 4         | 11        |
 | Posing & Making an Entrance | ATTR     | 4         | 11        |
 | Intimidate                  | COOL     | 1         | 7         |
+| Streetwise                  | COOL     | 4         | 10        |
 | Animal Handling             | EMP      | 1         | 6         |
 | Human Perception            | EMP      | 3         | 8         |
 | Persuasion                  | EMP      | 5         | 10        |
 | Seduction                   | EMP      | 4         | 9         |
 | Social                      | EMP      | 3         | 8         |
-| Streetwise                  | EMP      | 4         | 9         |
 | Awareness/Notice            | INT      | 6         | 11 (13)   |
 | Composition                 | INT      | 5         | 10        |
 | Cyberculture                | INT      | 2         | 7         |
