@@ -337,6 +337,7 @@ Some Roles also have additional Career Skills available, in addition to those su
 * Human Perception
 * Interrogation
 * Law & Criminology
+* Library Search
 * Martial Arts
 * Melee
 * Shadow/Track
