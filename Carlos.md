@@ -1,0 +1,108 @@
+Javier 'Carlos' Hernandes
+====
+
+| **Role**  | **Age** | **Ethnic origin** | **Gender**  |
+| ----      | ----    | ----              | ----        |
+| Cop       | 22      | Hispanic          | M           |
+
+| **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
+| ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
+| 5        | 5        | 4        | 8 (7)   | 7       | 8 (7)   | 4        | 5        | 4        |
+
+Derived Stats:
+* Run 12
+* Leap 3
+* Lift 50
+
+Career Skills
+
+| **Skills**                  | **Stat** | **Rank**  | **Total** |
+| ----                        | ----     | ---:      | ---:      |
+| Authority                   | COOL     |        10 |        15 |
+| Personal Grooming           | ATTR     |         3 |         7 |
+| Interrogation               | COOL     |         8 |        13 |
+| Streetwise                  | COOL     |         3 |         8 |
+| Human Perception            | EMP      |         5 |   13 (12) |
+| Awareness                   | INT      |         3 |        10 |
+| Law & Criminology           | INT      |         4 |        11 |
+| Library Search              | INT      |         7 |        14 |
+| Mathematics                 | INT      |         3 |        10 |
+| Shadow/Track                | INT      |         4 |        11 |
+| Spanish                     | INT      |         2 |         9 |
+| Dance                       | REF      |         1 |    9  (8) |
+| Dodge                       | REF      |         6 |   14 (13) |
+| Handgun                     | REF      |         7 |   15 (14) |
+| Heavy Weapons               | REF      |         3 |   11 (10) |
+| Martial Arts: Boxing        | REF      |         3 |   11 (10) |
+| Martial Arts: Wrestling     | REF      |         3 |   11 (10) |
+| Melee                       | REF      |         3 |   11 (10) |
+| Motorcycle                  | REF      |         3 |   11 (10) |
+| Rifle                       | REF      |         5 |   13 (12) |
+| Mechanic                    | TECH     |         3 |        11 |
+
+
+Equipment
+----
+
+### Gear
+
+Weapons:
+* Colt AMT Model 2000 w/ smartlink
+* Smith & Wesson Magnum w/ smartlink
+* Styer Aug w/ smartlink
+* Knife
+* Knuckledusters
+
+Armour:
+* Light armour jacket
+* Light armour pants
+* Kevlar vest
+* Heavy leather coat
+* Nylon helmet
+
+Vehicle:
+* Harley Davidson Thundergod (p20 Chromebook 1)
+
+Misc:
+* Smartgoggles: +1 w/ smartlink, Times Square marquee linked to various kit, image enhancement, anti-dazzle.
+* 1BR apt, furnished + utilities
+* Various clothing
+* TT acct
+* Nylon bag
+* Pocket TV
+* Pocket commo
+* Tech toolkit
+* Glowsticks x5
+* Flashlight
+* Breathing mask
+* Pocket PC
+* Binoculars
+* First aid kit
+* Mobile phone
+* Striptape binders x5
+* Police scanner
+
+### Cyberwear
+
+Neuralware Processor (1D6 + 1D6/2):
+* Chipware Socket: Weapons Tech (3), Posing & Making an Entrance (3)
+
+| **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
+| ----                    | ----                        | ----                    |
+| 8                       | 8                           | 92                      |
+
+Lifepath
+----
+
+* "Call me Carlos, because I like the music of Santiago"
+* Lived in corporate suburbia with corporate family.
+* Parents killed when young.
+* Became a cop as a way of dealing with parent loss.
+* Quiet, secretive, and distrustful; inconspicuous dress; short hair and sunnies.
+* Unattached.
+* Values law and order.
+* Treasures last photo of parents.
+* Two siblings: 20yo corporate sister (neutral); worshipped by 16yo brother.
+* Saved another cop's life, now he's a loyal friend who taught me how to use handguns and rifles.
+* Once had to bust a former friend for drugs in front of all his family, so now he hates me.
+* Was in a relationship with a gorgeous female ganger, but she hates me now too. Fortunately she doesn't have many friends.
