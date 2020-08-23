@@ -1,4 +1,4 @@
-Nguyễn Mai-Lan
+
 ====
 
 | **Role**  | **Age** | **Ethnic origin** | **Gender**  |

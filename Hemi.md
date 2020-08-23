@@ -1,4 +1,4 @@
-Hemi
+Hemia Te Tamira (Hemi)
 ====
 
 | **Role**  | **Age** | **Ethnic origin** | **Gender**  |
