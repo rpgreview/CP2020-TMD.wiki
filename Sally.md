@@ -15,29 +15,30 @@ Derived Stats:
 * Lift 50 (70)
 * Initiative: 1D10 + 10 (13)
 
-| **Skill**               | **Stat**  | **Rank**  | **Total** |
-| ----                    | :---:     | ---:      | ---:      |
-| Interface               | INT       |        10 | 20        |
-| Intimidate              | COOL      |         2 | 12        |
-| Oratory                 | COOL      |         3 | 13        |
-| Resist Torture/drugs    | COOL      |         3 | 13        |
-| Streetwise              | COOL      |         3 | 13        |
-| Persuasion              | EMP       |         2 | 5         |
-| Awareness/Notice        | INT       |         8 | 18 (20)   |
-| Composition             | INT       |         7 | 17        |
-| Cyberculture            | INT       |         3 | 13        |
-| Hide/evade              | INT       |         5 | 15        |
-| Library Search          | INT       |         7 | 17        |
-| Literature & Criticism  | INT       |         3 | 13        |
-| Mathematics             | INT       |         7 | 17        |
-| Physics                 | INT       |         2 | 12        |
-| Programing              | INT       |         3 | 13        |
-| Systems Admin           | INT       |         3 | 13        |
-| Handgun                 | REF       |         3 | 13 (16)   |
-| Martial Arts: Boxing    | REF       |         3 | 13        |
-| Martial Arts: Judo      | REF       |         3 | 13        |
-| Motorcycle              | REF       |         3 | 13 (15)   |
-| Stealth                 | REF       |         3 | 13        |
+| **Skill**               | **Stat**  | **IP** | **Rank**  | **Total** |
+| ----                    | :---:     | ---:   | ---:      | ---:      |
+| Interface               | INT       |    MAX |        10 | 20        |
+| Intimidate              | COOL      |        |         2 | 12        |
+| Oratory                 | COOL      |        |         3 | 13        |
+| Resist Torture/drugs    | COOL      |        |         3 | 13        |
+| Streetwise              | COOL      |   4/30 |         3 | 13        |
+| Human Perception        | EMP       |   1/10 |         0 | 5 (3)     |
+| Persuasion              | EMP       |        |         2 | 5 (3)     |
+| Awareness/Notice        | INT       |   3/80 |         8 | 18 (20)   |
+| Composition             | INT       |        |         7 | 17        |
+| Cyberculture            | INT       |   2/30 |         3 | 13        |
+| Hide/evade              | INT       |        |         5 | 15        |
+| Library Search          | INT       |        |         7 | 17        |
+| Literature & Criticism  | INT       |        |         3 | 13        |
+| Mathematics             | INT       |        |         7 | 17        |
+| Physics                 | INT       |        |         2 | 12        |
+| Programing              | INT       |        |         3 | 13        |
+| Systems Admin           | INT       |        |         3 | 13        |
+| Handgun                 | REF       |        |         3 | 13 (16)   |
+| Martial Arts: Boxing    | REF       |        |         3 | 13        |
+| Martial Arts: Judo      | REF       |        |         3 | 13        |
+| Motorcycle              | REF       |   3/30 |         3 | 13 (15)   |
+| Stealth                 | REF       |        |         3 | 13        |
 
 
 Gear

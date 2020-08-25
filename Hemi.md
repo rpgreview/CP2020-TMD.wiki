@@ -14,28 +14,31 @@ Derived Stats:
 * Leap 6
 * Lift 80
 
-| **Skills**            | **Stat** | **Rank**  | **Total** |
-| ----                  | ----     | ---:      | ---:      |
-| Combat Sense          | INT      | 9         | 11        |
-| Endurance             | BODY     | 4         | 12        |
-| Intimidate            | COOL     | 2         | 11        |
-| Resist Torture/Drugs  | COOL     | 2         | 11        |
-| Hide/Evade            | INT      | 2         | 4         |
-| Language: Tongan      | INT      | 7         | 9         |
-| Shadow/Track          | INT      | 2         | 4         |
-| Athletics             | REF      | 2         | 11        |
-| Dodge & Escape        | REF      | 2         | 11        |
-| Handgun               | REF      | 6         | 15 (17)   |
-| Heavy Weapons         | REF      | 2         | 11 (13)   |
-| Martial Arts (BJJ)    | REF      | 8         | 17        |
-| Melee                 | REF      | 2         | 11        |
-| Motorcycle            | REF      | 7         | 16 (18)   |
-| Rifle                 | REF      | 4         | 13 (15)   |
-| Stealth               | REF      | 2         | 11        |
-| SMG                   | REF      | 2         | 11 (13)   |
-| CyberTech             | TECH     | 2         | 4         |
-| First Aid             | TECH     | 3         | 5         |
-| Weapons Tech          | TECH     | 2         | 4         |
+| **Skills**            | **Stat** | **IP** | **Rank**  | **Total** |
+| ----                  | ----     | ---:   | ---:      | ---:      |
+| Combat Sense          | INT      |   7/90 | 9         | 11        |
+| Endurance             | BODY     |   1/40 | 4         | 12        |
+| Intimidate            | COOL     |        | 2         | 11        |
+| Resist Torture/Drugs  | COOL     |        | 2         | 11        |
+| Streetwise            | COOL     |   2/10 | 0         | 9         |
+| Human Perception      | EMP      |   1/10 | 0         | 6 (5)     |
+| Hide/Evade            | INT      |   5/20 | 2         | 4         |
+| Language: Tongan      | INT      |        | 7         | 9         |
+| Shadow/Track          | INT      |   2/20 | 2         | 4         |
+| Athletics             | REF      |        | 2         | 11        |
+| Dodge & Escape        | REF      |        | 2         | 11        |
+| Handgun               | REF      |        | 6         | 15 (17)   |
+| Heavy Weapons         | REF      |        | 2         | 11 (13)   |
+| Martial Arts (BJJ)    | REF      |   5/80 | 8         | 17        |
+| Martial Arts (Any)    |          |      3 |           |           |
+| Melee                 | REF      |        | 2         | 11        |
+| Motorcycle            | REF      |   1/70 | 7         | 16 (18)   |
+| Rifle                 | REF      |        | 4         | 13 (15)   |
+| Stealth               | REF      |   1/20 | 2         | 11        |
+| SMG                   | REF      |        | 2         | 11 (13)   |
+| CyberTech             | TECH     |   5/20 | 2         | 4         |
+| First Aid             | TECH     |        | 3         | 5         |
+| Weapons Tech          | TECH     |        | 2         | 4         |
 
 
 Gear

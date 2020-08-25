@@ -16,29 +16,30 @@ Derived Stats:
 
 Career Skills
 
-| **Skills**                  | **Stat** | **Rank**  | **Total** |
-| ----                        | ----     | ---:      | ---:      |
-| Authority                   | COOL     |        10 |        15 |
-| Personal Grooming           | ATTR     |         3 |         7 |
-| Interrogation               | COOL     |         8 |        13 |
-| Streetwise                  | COOL     |         3 |         8 |
-| Human Perception            | EMP      |         5 |   13 (12) |
-| Awareness                   | INT      |         3 |        10 |
-| Law & Criminology           | INT      |         4 |        11 |
-| Library Search              | INT      |         7 |        14 |
-| Mathematics                 | INT      |         3 |        10 |
-| Shadow/Track                | INT      |         4 |        11 |
-| Spanish                     | INT      |         2 |         9 |
-| Dance                       | REF      |         1 |    9  (8) |
-| Dodge                       | REF      |         6 |   14 (13) |
-| Handgun                     | REF      |         7 |   15 (14) |
-| Heavy Weapons               | REF      |         3 |   11 (10) |
-| Martial Arts: Boxing        | REF      |         3 |   11 (10) |
-| Martial Arts: Wrestling     | REF      |         3 |   11 (10) |
-| Melee                       | REF      |         3 |   11 (10) |
-| Motorcycle                  | REF      |         3 |   11 (10) |
-| Rifle                       | REF      |         5 |   13 (12) |
-| Mechanic                    | TECH     |         3 |        11 |
+| **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
+| ----                        | ----     | ---:   | ---:      | ---:      |
+| Authority                   | COOL     |    MAX |        10 |        15 |
+| Personal Grooming           | ATTR     |        |         3 |         7 |
+| Interrogation               | COOL     |        |         8 |        13 |
+| Streetwise                  | COOL     |        |         3 |         8 |
+| Human Perception            | EMP      |   2/50 |         5 |   13 (12) |
+| Awareness                   | INT      |   2/30 |         3 |        10 |
+| Law & Criminology           | INT      |        |         4 |        11 |
+| Library Search              | INT      |   1/70 |         7 |        14 |
+| Mathematics                 | INT      |        |         3 |        10 |
+| Shadow/Track                | INT      |        |         4 |        11 |
+| Spanish                     | INT      |        |         2 |         9 |
+| Dance                       | REF      |        |         1 |    9  (8) |
+| Dodge                       | REF      |        |         6 |   14 (13) |
+| Handgun                     | REF      |        |         7 |   15 (14) |
+| Heavy Weapons               | REF      |        |         3 |   11 (10) |
+| Martial Arts: Boxing        | REF      |        |         3 |   11 (10) |
+| Martial Arts: Wrestling     | REF      |        |         3 |   11 (10) |
+| Martial Arts: Any           |          |      2 |           |           |
+| Melee                       | REF      |        |         3 |   11 (10) |
+| Motorcycle                  | REF      |        |         3 |   11 (10) |
+| Rifle                       | REF      |        |         5 |   13 (12) |
+| Mechanics                   | TECH     |   5/30 |         3 |        11 |
 
 
 Equipment
