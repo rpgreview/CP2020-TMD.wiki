@@ -45,10 +45,10 @@ Derived Stats:
 | Martial Arts (Tae Kwon Do)  | REF      |        | 3         | 12        |
 | Motorcycle                  | REF      |        | 3         | 12        |
 | Stealth                     | REF      |        | 2         | 11        |
-| Mechanics                   | REF      |   4/10 | 0         | 9         |
 | Photo & Film                | TECH     |   1/10 | 0         | 8         |
 | Pick Pocket                 | TECH     |        | 3         | 11        |
 | Play Instrument             | TECH     |   4/50 | 5         | 13        |
+| Mechanics                   | TECH     |   4/10 | 0         | 8         |
 
 
 Gear

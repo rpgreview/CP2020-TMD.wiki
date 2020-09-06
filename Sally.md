@@ -34,14 +34,14 @@ Derived Stats:
 | Literature & Criticism  | INT       |        |         3 | 13        |
 | Mathematics             | INT       |        |         7 | 17        |
 | Physics                 | INT       |        |         2 | 12        |
-| Programing              | INT       |        |         3 | 13        |
-| Systems Admin           | INT       |   1/21 |         3 | 13        |
+| Programming             | INT       |        |         3 | 13        |
 | Handgun                 | REF       |        |         3 | 13 (16)   |
 | Martial Arts: Boxing    | REF       |        |         3 | 13        |
 | Martial Arts: Judo      | REF       |        |         3 | 13        |
 | Motorcycle              | REF       |   3/30 |         3 | 13 (15)   |
 | Stealth                 | REF       |        |         3 | 13        |
 | Mechanics               | TECH      |   1/10 |         0 | 5         |
+| Systems Admin           | TECH      |   1/21 |         3 | 8         |
 
 
 Gear
