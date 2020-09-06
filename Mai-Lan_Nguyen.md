@@ -54,13 +54,18 @@ Gear
 
 Armour:
 * Kevlar Jacket (Light)
+* Armored Stockings 6SP, EV0 (CB2 p28)
+* Pinamonte Boots SP20, EV0 feet/ankles only (CB3 p8)
 
 Weapons:
-* BudgetArms C-13 w/ Holster
+* BudgetArms C-13 w/ Speed Holster back (CB1 p13)
+* Militech Crusher SSG -1/-3 3D6/1D6+2 6/2 (special range: CB1 p42)
+* Nova .338 CityGun +1, 3D6, 7/3, 50m
+* Drug-a-Thug combat syringe (CB2 p45)
 
 Misc:
 * Clothes
-* Motorcycle
+* Motorcycle: Ashigaru (CB2 p93) w/ holster for Militech Crusher
 * Laptop
 * Guitar
 * Amp

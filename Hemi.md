@@ -48,7 +48,7 @@ Gear
 
 * Kendachi Monowhip: 350eb MEL 0 J P 206 NA ST 1-3M
 * Federated Arms: 454 DA "Super Chlef”: 375eb P 0 J P 406+3 (.454) 5 1 VR 50M, smart linked
-* Kalashnikov A-BO Heavy Assault Rifle: 550eb RIF -1 N E 606+2 (7.62MM> 35 3/25 ST 400M, smart linked
+* Kalashnikov A-BO Heavy Assault Rifle: 550eb RIF -1 N E 6D6+2 (7.62MM> 35 3/25 ST 400M, smart linked
 
 ### Bike
 
@@ -72,9 +72,17 @@ Implants (3D6 + 2):
 * Opti Shields, H.L: 1d6+2 book Chr 1
 * Subdermal armour sp 18 H.L. Book CP2020 1,200eb
 
+Bioware (1D6/2):
+* Nanosurgeons
+
+1x Cyberoptics (2D6 + 2):
+* Colour shift
+* Micro-optics
+* Times Square Marquee
+
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
-| 19                      | 14                          | 86                      |
+| 26.5                    | 19                          | 81                      |
 
 Lifepath
 ----
