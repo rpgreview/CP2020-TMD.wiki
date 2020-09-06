@@ -14,16 +14,16 @@ Derived Stats:
 * Leap 3
 * Lift 50
 
-Career Skills
-
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Authority                   | COOL     |    MAX |        10 |        15 |
+| Interfacing                 | INT      |    2/9 | LOCKED    |           |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
+| Endurance                   | BODY     |   1/10 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
 | Streetwise                  | COOL     |        |         3 |         8 |
 | Human Perception            | EMP      |   2/50 |         5 |   13 (12) |
-| Awareness                   | INT      |   2/30 |         3 |        10 |
+| Awareness                   | INT      |   5/30 |         3 |        10 |
 | Law & Criminology           | INT      |        |         4 |        11 |
 | Library Search              | INT      |   1/70 |         7 |        14 |
 | Mathematics                 | INT      |        |         3 |        10 |
@@ -31,7 +31,7 @@ Career Skills
 | Spanish                     | INT      |        |         2 |         9 |
 | Dance                       | REF      |        |         1 |    9  (8) |
 | Dodge                       | REF      |        |         6 |   14 (13) |
-| Handgun                     | REF      |        |         7 |   15 (14) |
+| Handgun                     | REF      |   2/70 |         7 |   15 (14) |
 | Heavy Weapons               | REF      |        |         3 |   11 (10) |
 | Martial Arts: Boxing        | REF      |        |         3 |   11 (10) |
 | Martial Arts: Wrestling     | REF      |        |         3 |   11 (10) |
@@ -39,7 +39,7 @@ Career Skills
 | Melee                       | REF      |        |         3 |   11 (10) |
 | Motorcycle                  | REF      |        |         3 |   11 (10) |
 | Rifle                       | REF      |        |         5 |   13 (12) |
-| Mechanics                   | TECH     |   5/30 |         3 |        11 |
+| Mechanics                   | TECH     |   9/30 |         3 |        11 |
 
 
 Equipment

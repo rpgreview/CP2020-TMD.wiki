@@ -1,4 +1,4 @@
-
+Mai-Lan Nguyễn
 ====
 
 | **Role**  | **Age** | **Ethnic origin** | **Gender**  |
@@ -17,9 +17,12 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Charismatic Leadership      | EMP      |   9/80 | 8         | 13        |
+| Authority                   | COOL     |   1/10 | LOCKED    |           |
+| Interfacing                 | INT      |   2/10 | LOCKED    |           |
 | Swimming                    | BODY     |        | 1         | 7         |
-| Personal Grooming           | ATTR     |        | 4         | 11        |
+| Personal Grooming           | ATTR     |   2/40 | 4         | 11        |
 | Posing & Making an Entrance | ATTR     |        | 4         | 11        |
+| Endurance                   | BODY     |   1/10 | 0         | 7         |
 | Intimidate                  | COOL     |        | 1         | 7         |
 | Streetwise                  | COOL     |        | 4         | 10        |
 | Animal Handling             | EMP      |        | 1         | 6         |
@@ -27,7 +30,7 @@ Derived Stats:
 | Persuasion                  | EMP      |   1/50 | 5         | 10        |
 | Seduction                   | EMP      |        | 4         | 9         |
 | Social                      | EMP      |        | 3         | 8         |
-| Awareness/Notice            | INT      |   3/60 | 6         | 11 (13)   |
+| Awareness/Notice            | INT      |   6/60 | 6         | 11 (13)   |
 | Composition                 | INT      |        | 5         | 10        |
 | Cyberculture                | INT      |        | 2         | 7         |
 | Hide/Evade                  | INT      |        | 2         | 7         |
@@ -42,7 +45,8 @@ Derived Stats:
 | Martial Arts (Tae Kwon Do)  | REF      |        | 3         | 12        |
 | Motorcycle                  | REF      |        | 3         | 12        |
 | Stealth                     | REF      |        | 2         | 11        |
-| Mechanics                   | REF      |   3/10 | 0         | 9         |
+| Mechanics                   | REF      |   4/10 | 0         | 9         |
+| Photo & Film                | TECH     |   1/10 | 0         | 8         |
 | Pick Pocket                 | TECH     |        | 3         | 11        |
 | Play Instrument             | TECH     |   4/50 | 5         | 13        |
 
@@ -93,6 +97,7 @@ Cyberweapons (3D6+1):
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
 | 43.5                    | 43.5                        | 56.5                    |
+
 
 Lifepath
 ----
