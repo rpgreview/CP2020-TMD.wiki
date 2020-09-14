@@ -50,8 +50,9 @@ Gear
 ### Weapons (all wpns from blackhands streat wpns)
 
 * Kendachi Monowhip: 350eb MEL 0 J P 206 NA ST 1-3M
-* Federated Arms: 454 DA "Super Chlef”: 375eb P 0 J P 406+3 (.454) 5 1 VR 50M, smart linked
-* Kalashnikov A-BO Heavy Assault Rifle: 550eb RIF -1 N E 6D6+2 (7.62MM> 35 3/25 ST 400M, smart linked
+* Kendachi Dragon: CB01/p48. 4m. 1D6 x2 body areas in first round; this continues on 1x body area in second round. Only SP15+ effective defence.
+* Federated Arms: 454 DA "Super Chief”: 375eb P 0 J P 406+3 (.454 ammo) 5 1 VR 50M, smart linked
+* Kalashnikov A-BO Heavy Assault Rifle: 550eb RIF -1 N E 6D6+2 (7.62MM AP rounds) 35 3/25 ST 400M, smart linked
 
 ### Bike
 
