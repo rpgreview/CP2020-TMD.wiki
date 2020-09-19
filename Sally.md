@@ -53,6 +53,13 @@ Gear
 * Light Armour Jacket (SP 14)
 * Heavy Leather Pants (SP 4)
 
+| **Hit Location**  | **SP**  | **Base Enc**  | **Layers**  | **Layers Enc**  | **Total Enc** | **Scaled Enc**  |
+| ----              | ---:    | ---:          | ---:        | ---:            | ---:          | ---:            |
+| Head              | 20      | 0             | 1           | 0               | 0             | 0               |
+| Torso             | 14      | 0             | 1           | 0               | 0             | 0               |
+| Arms              | 14      | 0             | 1           | 0               | 0             | 0               |
+| Legs              | 4       | 0             | 1           | 0               | 0             | 0               |
+
 ### Weapons
 
 Sternmeyer Type 35:

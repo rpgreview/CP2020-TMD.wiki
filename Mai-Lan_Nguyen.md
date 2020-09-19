@@ -61,6 +61,13 @@ Armour:
 * Armored Stockings 6SP, EV0 (CB2 p28)
 * Pinamonte Boots SP20, EV0 feet/ankles only (CB3 p8)
 
+| **Hit Location**  | **SP**  | **Base Enc**  | **Layers**  | **Layers Enc**  | **Total Enc** | **Scaled Enc**  |
+| ----              | ---:    | ---:          | ---:        | ---:            | ---:          | ---:            |
+| Head              | 0       | 0             | 0           | 0               | 0             | 0               |
+| Torso             | 14      | 0             | 1           | 0               | 0             | 0               |
+| Arms              | 14      | 0             | 1           | 0               | 0             | 0               |
+| Legs              | 26      | 0             | 2           | 1               | 1             | 1               |
+
 Weapons:
 * BudgetArms C-13 w/ Speed Holster back (CB1 p13)
 * Militech Crusher SSG -1/-3 3D6/1D6+2 6/2 (special range: CB1 p42)

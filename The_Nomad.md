@@ -7,7 +7,7 @@
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 8        | 8        | 7        | 8 (5)   | 6       | 8 (6)   | 8        | 9        | 7        |
+| 8        | 8        | 7        | 8 (5)   | 6       | 8 (7)   | 8        | 9        | 7        |
 
 Derived Stats:
 * Run 21
@@ -31,14 +31,14 @@ Derived Stats:
 | Literature & Criticism      | INT      |        | 2         | 8         |
 | Mathematics                 | INT      |        | 2         | 8         |
 | Wilderness Survival         | INT      |        | 4         | 10        |
-| Athletics                   | REF      |        | 3         | 11 (9)    |
-| Dodge/Escape                | REF      |        | 4         | 12 (10)   |
-| Drive                       | REF      | 6/50   | 5         | 13 (13)   |
-| Martial Arts (Boxing)       | REF      |        | 5         | 13 (11)   |
-| Martial Arts (Wrestling)    | REF      |        | 4         | 12 (10)   |
+| Athletics                   | REF      |        | 3         | 11 (10)   |
+| Dodge/Escape                | REF      |        | 4         | 12 (11)   |
+| Drive                       | REF      | 6/50   | 5         | 13 (14)   |
+| Martial Arts (Boxing)       | REF      |        | 5         | 13 (12)   |
+| Martial Arts (Wrestling)    | REF      |        | 4         | 12 (11)   |
 | Martial Arts (any)          |          | 3      |           |           |
-| Rifle                       | REF      | 6/50   | 5         | 13 (14)   |
-| Stealth                     | REF      |        | 4         | 12 (10)   |
+| Rifle                       | REF      | 6/50   | 5         | 13 (15)   |
+| Stealth                     | REF      |        | 4         | 12 (11)   |
 | Mechanics                   | TECH     | MAX    | 10        | 18        |
 
 
@@ -47,17 +47,16 @@ Gear
 
 ### Armour
 
-* Armoured Duster: SP 8, Arms/Torso/Legs + Hood (50% chance to protect while hood up), EV 1
+* Armoured Duster: SP 8, Arms/Torso/Legs + Hood (50% chance to protect while hood up), EV 0
 * Medium Jacket
 * Flack Pants
 
-| **Arms**  | **Legs**  | **Torso** | **Head**  |
-| :---:     | :---:     | :---:     | :---:     |
-| 22        | 24        | 22        | 0 (8)     |
-
-| **Raw Encumberance**  | **Scaled Encumberance** | **REF Scale Factor**  |
-| :---:                 | :---:                   | :---:                 |
-| 3                     | 2                       | 80%                   |
+| **Hit Location**  | **SP**  | **Base Enc**  | **Layers**  | **Layers Enc**  | **Total Enc** | **Scaled Enc**  |
+| ----              | ---:    | ---:          | ---:        | ---:            | ---:          | ---:            |
+| Head              | 0 (8)   | 0             | 0           | 0               | 0             | 0               |
+| Torso             | 22      | 1             | 2           | 1               | 2             | 1.5             |
+| Arms              | 22      | 0             | 2           | See Torso       | 0             | 0               |
+| Legs              | 24      | 1             | 2           | See Torso       | 1             | 0.75            |
 
 ### Weapons
 

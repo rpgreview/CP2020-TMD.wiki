@@ -7,7 +7,7 @@ Javier 'Carlos' Hernandes
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 5        | 5        | 4        | 8 (7)   | 7       | 8 (7)   | 4        | 5        | 4        |
+| 5        | 5        | 4        | 8 (7)   | 7       | 8 (6)   | 4        | 5        | 4        |
 
 Derived Stats:
 * Run 12
@@ -29,16 +29,16 @@ Derived Stats:
 | Mathematics                 | INT      |        |         3 |        10 |
 | Shadow/Track                | INT      |        |         4 |        11 |
 | Spanish                     | INT      |        |         2 |         9 |
-| Dance                       | REF      |        |         1 |    9  (8) |
-| Dodge                       | REF      |        |         6 |   14 (13) |
-| Handgun                     | REF      |   2/70 |         7 |   15 (14) |
-| Heavy Weapons               | REF      |        |         3 |   11 (10) |
-| Martial Arts: Boxing        | REF      |        |         3 |   11 (10) |
-| Martial Arts: Wrestling     | REF      |        |         3 |   11 (10) |
+| Dance                       | REF      |        |         1 |    9  (7) |
+| Dodge                       | REF      |        |         6 |   14 (12) |
+| Handgun                     | REF      |   2/70 |         7 |   15 (13) |
+| Heavy Weapons               | REF      |        |         3 |   11  (9) |
+| Martial Arts: Boxing        | REF      |        |         3 |   11  (9) |
+| Martial Arts: Wrestling     | REF      |        |         3 |   11  (9) |
 | Martial Arts: Any           |          |      2 |           |           |
-| Melee                       | REF      |        |         3 |   11 (10) |
-| Motorcycle                  | REF      |        |         3 |   11 (10) |
-| Rifle                       | REF      |        |         5 |   13 (12) |
+| Melee                       | REF      |        |         3 |   11  (9) |
+| Motorcycle                  | REF      |        |         3 |   11  (9) |
+| Rifle                       | REF      |        |         5 |   13 (11) |
 | Mechanics                   | TECH     |   9/30 |         3 |        11 |
 
 
@@ -60,6 +60,13 @@ Armour:
 * Kevlar vest
 * Heavy leather coat
 * Nylon helmet
+
+| **Hit Location**  | **SP**  | **Base Enc**  | **Layers**  | **Layers Enc**  | **Total Enc** | **Scaled Enc**  |
+| ----              | ---:    | ---:          | ---:        | ---:            | ---:          | ---:            |
+| Head              | 20      | 0             | 1           | 0               | 0             | 0               |
+| Torso             | 20      | 0             | 3           | 3               | 3             | 3               |
+| Arms              | 16      | 0             | 2           | See Torso       | 0             | 0               |
+| Legs              | 14      | 0             | 1           | 0               | 0             | 0               |
 
 Vehicle:
 * Harley Davidson Thundergod (p20 Chromebook 1)
