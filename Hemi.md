@@ -93,7 +93,7 @@ Lifepath
 
 * He comes from a Tongan only crime family, his mother got to uppity and Hemi’s father sold her.
 * Hemi has tinted hair which he loves but it looks shocking.
-* He is covered in traditional tattoos and ritual scares and yet somehow has a girlfriend (emili) in the corporate zone he lives in thanks to his father’s money. Note Emili’s friends and family hate Hemi.
+* He is covered in traditional tattoos and ritual scars and yet somehow has a girlfriend (emili) in the corporate zone he lives in thanks to his father’s money. Note Emili’s friends and family hate Hemi.
 * Hemi’s personality is Stable and Serious.
 * He values no one
 * Hemi values his word
