@@ -24,13 +24,13 @@ Derived Stats:
 | Oratory                 | COOL      |        |         3 | 13        |
 | Resist Torture/drugs    | COOL      |        |         3 | 13        |
 | Streetwise              | COOL      |   5/30 |         3 | 13        |
-| Human Perception        | EMP       |   1/10 |         0 | 5 (3)     |
+| Human Perception        | EMP       |   3/10 |         0 | 5 (3)     |
 | Persuasion              | EMP       |        |         2 | 5 (3)     |
-| Awareness/Notice        | INT       |   6/80 |         8 | 18 (20)   |
+| Awareness/Notice        | INT       |   8/80 |         8 | 18 (20)   |
 | Composition             | INT       |        |         7 | 17        |
-| Cyberculture            | INT       |   3/30 |         3 | 13        |
+| Cyberculture            | INT       |   6/30 |         3 | 13        |
 | Hide/evade              | INT       |        |         5 | 15        |
-| Library Search          | INT       |   2/70 |         7 | 17        |
+| Library Search          | INT       |   5/70 |         7 | 17        |
 | Literature & Criticism  | INT       |        |         3 | 13        |
 | Mathematics             | INT       |        |         7 | 17        |
 | Physics                 | INT       |        |         2 | 12        |

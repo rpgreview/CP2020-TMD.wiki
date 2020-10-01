@@ -19,12 +19,13 @@ Derived Stats:
 | Authority                   | COOL     |    MAX |        10 |        15 |
 | Interfacing                 | INT      |    2/9 | LOCKED    |           |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
+| Posing & Making an Entrance | ATTR     |   3/10 |         0 |         4 |
 | Endurance                   | BODY     |   1/10 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
-| Streetwise                  | COOL     |        |         3 |         8 |
-| Human Perception            | EMP      |   2/50 |         5 |   13 (12) |
-| Awareness                   | INT      |   5/30 |         3 |        10 |
-| Law & Criminology           | INT      |        |         4 |        11 |
+| Streetwise                  | COOL     |   2/30 |         3 |         8 |
+| Human Perception            | EMP      |   4/50 |         5 |   13 (12) |
+| Awareness                   | INT      |   7/30 |         3 |        10 |
+| Law & Criminology           | INT      |   3/40 |         4 |        11 |
 | Library Search              | INT      |   1/70 |         7 |        14 |
 | Mathematics                 | INT      |        |         3 |        10 |
 | Shadow/Track                | INT      |        |         4 |        11 |

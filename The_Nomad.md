@@ -24,11 +24,11 @@ Derived Stats:
 | Swimming                    | BODY     |        | 1         | 9         |
 | Streetwise                  | COOL     | 3/10   | 0         | 8         |
 | Animal Handling             | EMP      |        | 2         | 7         |
-| Human Perception            | EMP      | 1/40   | 4         | 9         |
-| Leadership                  | EMP      | 2/20   | 2         | 7         |
+| Human Perception            | EMP      | 3/40   | 4         | 9         |
+| Leadership                  | EMP      | 4/20   | 2         | 7         |
 | Awareness/Notice            | INT      | 3/70   | 7         | 13 (15)   |
 | Hide/Evasion                | INT      |        | 3         | 9         |
-| Literature & Criticism      | INT      |        | 2         | 8         |
+| Literature & Criticism      | INT      | 2/20   | 2         | 8         |
 | Mathematics                 | INT      |        | 2         | 8         |
 | Wilderness Survival         | INT      |        | 4         | 10        |
 | Athletics                   | REF      |        | 3         | 11 (10)   |
