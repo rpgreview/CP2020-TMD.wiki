@@ -7,7 +7,7 @@ Javier 'Carlos' Hernandes
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 5        | 5        | 4        | 8 (7)   | 7       | 8 (6)   | 4        | 5        | 4        |
+| 5        | 5        | 4        | 8 (7)   | 7       | 8       | 4        | 5        | 4        |
 
 Derived Stats:
 * Run 12
@@ -49,24 +49,25 @@ Equipment
 ### Gear
 
 Weapons:
+* Kendachi Dragon + clip
 * Colt AMT Model 2000 w/ smartlink
 * Smith & Wesson Magnum w/ smartlink
 * Styer Aug w/ smartlink
 * Knife
 * Knuckledusters
+* Incendiary ammo
 
 Armour:
 * Light armour jacket
 * Light armour pants
 * Kevlar vest
-* Heavy leather coat
 * Nylon helmet
 
 | **Hit Location**  | **SP**  | **Base Enc**  | **Layers**  | **Layers Enc**  | **Total Enc** | **Scaled Enc**  |
 | ----              | ---:    | ---:          | ---:        | ---:            | ---:          | ---:            |
 | Head              | 20      | 0             | 1           | 0               | 0             | 0               |
-| Torso             | 20      | 0             | 3           | 3               | 3             | 3               |
-| Arms              | 16      | 0             | 2           | See Torso       | 0             | 0               |
+| Torso             | 19      | 0             | 2           | 1               | 1             | 1               |
+| Arms              | 14      | 0             | 1           | See Torso       | 0             | 0               |
 | Legs              | 14      | 0             | 1           | 0               | 0             | 0               |
 
 Vehicle:
@@ -90,6 +91,8 @@ Misc:
 * Mobile phone
 * Striptape binders x5
 * Police scanner
+* Pizza
+* Donut
 
 ### Cyberwear
 
