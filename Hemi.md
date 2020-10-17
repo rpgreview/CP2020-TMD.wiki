@@ -16,9 +16,9 @@ Derived Stats:
 
 | **Skills**            | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                  | ----     | ---:   | ---:      | ---:      |
-| Combat Sense          | INT      |  13/90 | 9         | 11        |
+| Combat Sense          | INT      |  17/90 | 9         | 11        |
 | Authority             | COOL     |   3/10 | LOCKED    |           |
-| Interfacing           | INT      |   1/10 | LOCKED    |           |
+| Interfacing           | INT      |   2/10 | LOCKED    |           |
 | Endurance             | BODY     |   1/40 | 4         | 12        |
 | Intimidate            | COOL     |        | 2         | 11        |
 | Resist Torture/Drugs  | COOL     |        | 2         | 11        |
@@ -27,20 +27,20 @@ Derived Stats:
 | Hide/Evade            | INT      |   5/20 | 2         | 4         |
 | Language: Tongan      | INT      |        | 7         | 9         |
 | Shadow/Track          | INT      |   2/20 | 2         | 4         |
-| Athletics             | REF      |        | 2         | 11        |
+| Athletics             | REF      |   2/20 | 2         | 11        |
 | Dodge & Escape        | REF      |        | 2         | 11        |
 | Handgun               | REF      |        | 6         | 15 (17)   |
 | Heavy Weapons         | REF      |        | 2         | 11 (13)   |
 | Martial Arts (BJJ)    | REF      |   5/80 | 8         | 17        |
 | Martial Arts (Any)    |          |      3 |           |           |
-| Melee                 | REF      |   3/20 | 2         | 11        |
+| Melee                 | REF      |   6/20 | 2         | 11        |
 | Motorcycle            | REF      |   1/70 | 7         | 16 (18)   |
-| Rifle                 | REF      |   3/40 | 4         | 13 (15)   |
-| Stealth               | REF      |   1/20 | 2         | 11        |
+| Rifle                 | REF      |   9/40 | 4         | 13 (15)   |
+| Stealth               | REF      |   4/20 | 2         | 11        |
 | SMG                   | REF      |        | 2         | 11 (13)   |
 | CyberTech             | TECH     |   8/20 | 2         | 4         |
 | First Aid             | TECH     |        | 3         | 5         |
-| Mechanics             | TECH     |   1/10 | 0         | 2         |
+| Mechanics             | TECH     |   2/10 | 0         | 2         |
 | Weapons Tech          | TECH     |        | 2         | 4         |
 
 

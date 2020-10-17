@@ -18,7 +18,7 @@ Derived Stats:
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Charismatic Leadership      | EMP      |   9/80 | 8         | 13        |
 | Authority                   | COOL     |   1/10 | LOCKED    |           |
-| Interfacing                 | INT      |   2/10 | LOCKED    |           |
+| Interfacing                 | INT      |   3/10 | LOCKED    |           |
 | Swimming                    | BODY     |        | 1         | 7         |
 | Personal Grooming           | ATTR     |   4/40 | 4         | 11        |
 | Posing & Making an Entrance | ATTR     |   2/40 | 4         | 11        |
@@ -38,17 +38,17 @@ Derived Stats:
 | Know Language: French       | INT      |        | 1         | 6         |
 | Law & Criminology           | INT      |        | 1         | 6         |
 | Literature & Criticism      | INT      |   1/30 | 3         | 8         |
-| Athletics                   | REF      |        | 2         | 11        |
+| Athletics                   | REF      |   3/20 | 2         | 11        |
 | Dance                       | REF      |        | 2         | 11        |
 | Driving                     | REF      |   1/10 | 1         | 10        |
-| Handgun                     | REF      |        | 2         | 11        |
-| Martial Arts (Tae Kwon Do)  | REF      |        | 3         | 12        |
+| Handgun                     | REF      |   5/20 | 2         | 11        |
+| Martial Arts (Tae Kwon Do)  | REF      |  5/120 | 3         | 12        |
 | Motorcycle                  | REF      |        | 3         | 12        |
-| Stealth                     | REF      |        | 2         | 11        |
+| Stealth                     | REF      |   3/20 | 2         | 11        |
 | Photo & Film                | TECH     |   1/10 | 0         | 8         |
 | Pick Pocket                 | TECH     |        | 3         | 11        |
 | Play Instrument             | TECH     |   4/50 | 5         | 13        |
-| Mechanics                   | TECH     |   4/10 | 0         | 8         |
+| Mechanics                   | TECH     |   7/10 | 0         | 8         |
 
 
 Gear

@@ -17,30 +17,32 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Authority                   | COOL     |    MAX |        10 |        15 |
-| Interfacing                 | INT      |    2/9 | LOCKED    |           |
+| Interfacing                 | INT      |    4/9 | LOCKED    |           |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
 | Posing & Making an Entrance | ATTR     |   3/10 |         0 |         4 |
 | Endurance                   | BODY     |   1/10 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
 | Streetwise                  | COOL     |   2/30 |         3 |         8 |
 | Human Perception            | EMP      |   4/50 |         5 |   13 (12) |
-| Awareness/Notice            | INT      |   7/30 |         3 |        10 |
+| Awareness/Notice            | INT      |  10/30 |         3 |        10 |
 | Law & Criminology           | INT      |   3/40 |         4 |        11 |
 | Library Search              | INT      |   1/70 |         7 |        14 |
 | Mathematics                 | INT      |        |         3 |        10 |
 | Shadow/Track                | INT      |        |         4 |        11 |
 | Spanish                     | INT      |        |         2 |         9 |
+| Athletics                   | REF      |   2/10 |         0 |         8 |
 | Dance                       | REF      |        |         1 |    9  (7) |
-| Dodge                       | REF      |        |         6 |   14 (12) |
-| Handgun                     | REF      |   2/70 |         7 |   15 (13) |
+| Dodge                       | REF      |   2/60 |         6 |   14 (12) |
+| Handgun                     | REF      |   6/70 |         7 |   15 (13) |
 | Heavy Weapons               | REF      |        |         3 |   11  (9) |
-| Martial Arts: Boxing        | REF      |        |         3 |   11  (9) |
+| Martial Arts: Boxing        | REF      |   2/30 |         3 |   11  (9) |
 | Martial Arts: Wrestling     | REF      |        |         3 |   11  (9) |
 | Martial Arts: Any           |          |      2 |           |           |
 | Melee                       | REF      |        |         3 |   11  (9) |
 | Motorcycle                  | REF      |        |         3 |   11  (9) |
 | Rifle                       | REF      |        |         5 |   13 (11) |
-| Mechanics                   | TECH     |   9/40 |         4 |         8 |
+| Stealth                     | REF      |   3/10 |         0 |         8 |
+| Mechanics                   | TECH     |  10/40 |         4 |         8 |
 
 
 Equipment
