@@ -31,16 +31,16 @@ Derived Stats:
 | Shadow/Track                | INT      |        |         4 |        11 |
 | Spanish                     | INT      |        |         2 |         9 |
 | Athletics                   | REF      |   2/10 |         0 |         8 |
-| Dance                       | REF      |        |         1 |    9  (7) |
-| Dodge                       | REF      |   2/60 |         6 |   14 (12) |
-| Handgun                     | REF      |   6/70 |         7 |   15 (13) |
-| Heavy Weapons               | REF      |        |         3 |   11  (9) |
-| Martial Arts: Boxing        | REF      |   2/30 |         3 |   11  (9) |
-| Martial Arts: Wrestling     | REF      |        |         3 |   11  (9) |
+| Dance                       | REF      |        |         1 |         9 |
+| Dodge                       | REF      |   2/60 |         6 |        14 |
+| Handgun                     | REF      |   6/70 |         7 |        15 |
+| Heavy Weapons               | REF      |        |         3 |        11 |
+| Martial Arts: Boxing        | REF      |   2/30 |         3 |        11 |
+| Martial Arts: Wrestling     | REF      |        |         3 |        11 |
 | Martial Arts: Any           |          |      2 |           |           |
-| Melee                       | REF      |        |         3 |   11  (9) |
-| Motorcycle                  | REF      |        |         3 |   11  (9) |
-| Rifle                       | REF      |        |         5 |   13 (11) |
+| Melee                       | REF      |        |         3 |        11 |
+| Motorcycle                  | REF      |        |         3 |        11 |
+| Rifle                       | REF      |        |         5 |        13 |
 | Stealth                     | REF      |   3/10 |         0 |         8 |
 | Mechanics                   | TECH     |  10/40 |         4 |         8 |
 
