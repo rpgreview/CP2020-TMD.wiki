@@ -24,7 +24,7 @@ Derived Stats:
 | Interrogation               | COOL     |        |         8 |        13 |
 | Streetwise                  | COOL     |   2/30 |         3 |         8 |
 | Human Perception            | EMP      |   4/50 |         5 |   13 (12) |
-| Awareness                   | INT      |   7/30 |         3 |        10 |
+| Awareness/Notice            | INT      |   7/30 |         3 |        10 |
 | Law & Criminology           | INT      |   3/40 |         4 |        11 |
 | Library Search              | INT      |   1/70 |         7 |        14 |
 | Mathematics                 | INT      |        |         3 |        10 |
