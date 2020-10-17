@@ -40,7 +40,7 @@ Derived Stats:
 | Melee                       | REF      |        |         3 |   11  (9) |
 | Motorcycle                  | REF      |        |         3 |   11  (9) |
 | Rifle                       | REF      |        |         5 |   13 (11) |
-| Mechanics                   | TECH     |   9/30 |         3 |        11 |
+| Mechanics                   | TECH     |   9/40 |         4 |         8 |
 
 
 Equipment
@@ -101,7 +101,7 @@ Neuralware Processor (1D6 + 1D6/2):
 
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
-| 8                       | 8                           | 92                      |
+| 4                       | 4                           | 96                      |
 
 Lifepath
 ----
