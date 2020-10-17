@@ -17,33 +17,33 @@ Derived Stats:
 
 | **Skill**               | **Stat**  | **IP** | **Rank**  | **Total** |
 | ----                    | :---:     | ---:   | ---:      | ---:      |
-| Interface               | INT       |    MAX |        10 | 20        |
-| Authority               | COOL      |   1/10 | LOCKED    |           |
-| Endurance               | BODY      |   1/10 |         0 | 5 (7)     |
-| Intimidate              | COOL      |        |         2 | 12        |
-| Oratory                 | COOL      |        |         3 | 13        |
-| Resist Torture/drugs    | COOL      |        |         3 | 13        |
-| Streetwise              | COOL      |   5/30 |         3 | 13        |
-| Human Perception        | EMP       |   3/10 |         0 | 5 (3)     |
-| Persuasion              | EMP       |        |         2 | 5 (3)     |
-| Awareness/Notice        | INT       |   9/80 |         8 | 18 (20)   |
-| Composition             | INT       |        |         7 | 17        |
-| Cyberculture            | INT       |   6/30 |         3 | 13        |
-| Hide/evade              | INT       |        |         5 | 15        |
-| Library Search          | INT       |   5/70 |         7 | 17        |
-| Literature & Criticism  | INT       |        |         3 | 13        |
-| Mathematics             | INT       |        |         7 | 17        |
-| Physics                 | INT       |        |         2 | 12        |
-| Programming             | INT       |   5/30 |         3 | 13        |
-| Athletics               | REF       |   2/10 |         0 | 10        |
-| Dodge                   | REF       |   2/10 |         0 | 10        |
-| Handgun                 | REF       |   2/30 |         3 | 13 (16)   |
-| Martial Arts: Boxing    | REF       |        |         3 | 13        |
-| Martial Arts: Judo      | REF       |        |         3 | 13        |
-| Motorcycle              | REF       |   3/30 |         3 | 13 (15)   |
-| Stealth                 | REF       |   3/30 |         3 | 13        |
-| Mechanics               | TECH      |   2/10 |         0 | 5         |
-| Systems Admin           | TECH      |   1/21 |         3 | 8         |
+| Interface               | INT       |    MAX |        10 |        20 |
+| Authority               | COOL      |   1/10 |    LOCKED |           |
+| Endurance               | BODY      |   1/10 |         0 |     5 (7) |
+| Intimidate              | COOL      |        |         2 |        12 |
+| Oratory                 | COOL      |        |         3 |        13 |
+| Resist Torture/drugs    | COOL      |        |         3 |        13 |
+| Streetwise              | COOL      |   5/30 |         3 |        13 |
+| Human Perception        | EMP       |   3/10 |         0 |     5 (3) |
+| Persuasion              | EMP       |        |         2 |     5 (3) |
+| Awareness/Notice        | INT       |   9/80 |         8 |   18 (20) |
+| Composition             | INT       |        |         7 |        17 |
+| Cyberculture            | INT       |   6/30 |         3 |        13 |
+| Hide/evade              | INT       |        |         5 |        15 |
+| Library Search          | INT       |   5/70 |         7 |        17 |
+| Literature & Criticism  | INT       |        |         3 |        13 |
+| Mathematics             | INT       |        |         7 |        17 |
+| Physics                 | INT       |        |         2 |        12 |
+| Programming             | INT       |   5/30 |         3 |        13 |
+| Athletics               | REF       |   2/10 |         0 |        10 |
+| Dodge                   | REF       |   2/10 |         0 |        10 |
+| Handgun                 | REF       |   2/30 |         3 |   13 (16) |
+| Martial Arts: Boxing    | REF       |        |         3 |        13 |
+| Martial Arts: Judo      | REF       |        |         3 |        13 |
+| Motorcycle              | REF       |   3/30 |         3 |   13 (15) |
+| Stealth                 | REF       |   3/30 |         3 |        13 |
+| Mechanics               | TECH      |   2/10 |         0 |         5 |
+| Systems Admin           | TECH      |   1/21 |         3 |         8 |
 
 
 Gear
