@@ -120,3 +120,4 @@ Lifepath
 * Saved another cop's life, now he's a loyal friend who taught me how to use handguns and rifles.
 * Once had to bust a former friend for drugs in front of all his family, so now he hates me.
 * Was in a relationship with a gorgeous female ganger, but she hates me now too. Fortunately she doesn't have many friends.
+* Associated with Palo Alto PD.

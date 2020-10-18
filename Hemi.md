@@ -99,6 +99,6 @@ Lifepath
 * Hemi values his word
 * Hemi thinks people are tools to be used and discarded when they have served their purpose
 * Hemi enjoys participating in UFC/MMA competitions
-* he has a martial arts instructor sensei who I guess would be involved in the fight circuit
+* he has a martial arts instructor sensei, Tenyai, involved in the fight circuit
 * And probaly a promotor
 * street type might respect him but see him as a bit of a pretty boy
