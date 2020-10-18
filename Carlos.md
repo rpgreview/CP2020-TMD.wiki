@@ -17,7 +17,7 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Authority                   | COOL     |    MAX |        10 |        15 |
-| Interfacing                 | INT      |    4/9 | LOCKED    |           |
+| Interfacing                 | INT      |    4/9 |    LOCKED |           |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
 | Posing & Making an Entrance | ATTR     |   3/10 |         0 |         4 |
 | Endurance                   | BODY     |   1/10 |         0 |         5 |
