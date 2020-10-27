@@ -17,14 +17,15 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Authority                   | COOL     |    MAX |        10 |        15 |
-| Interfacing                 | INT      |    4/9 |    LOCKED |           |
+| Interfacing                 | INT      |    6/9 |    LOCKED |           |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
 | Posing & Making an Entrance | ATTR     |   3/10 |         0 |         4 |
 | Endurance                   | BODY     |   1/10 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
 | Streetwise                  | COOL     |   2/30 |         3 |         8 |
 | Human Perception            | EMP      |   4/50 |         5 |   13 (12) |
-| Awareness/Notice            | INT      |  10/30 |         3 |        10 |
+| Social                      | EMP      |   2/10 |         0 |     8 (7) |
+| Awareness/Notice            | INT      |  14/30 |         3 |        10 |
 | Law & Criminology           | INT      |   3/40 |         4 |        11 |
 | Library Search              | INT      |   1/70 |         7 |        14 |
 | Mathematics                 | INT      |        |         3 |        10 |
@@ -35,14 +36,14 @@ Derived Stats:
 | Dodge                       | REF      |   2/60 |         6 |        14 |
 | Handgun                     | REF      |   6/70 |         7 |        15 |
 | Heavy Weapons               | REF      |        |         3 |        11 |
-| Martial Arts: Boxing        | REF      |   2/30 |         3 |        11 |
+| Martial Arts: Boxing        | REF      |   5/30 |         3 |        11 |
 | Martial Arts: Wrestling     | REF      |        |         3 |        11 |
 | Martial Arts: Any           |          |      2 |           |           |
 | Melee                       | REF      |        |         3 |        11 |
-| Motorcycle                  | REF      |        |         3 |        11 |
+| Motorcycle                  | REF      |   3/30 |         3 |        11 |
 | Rifle                       | REF      |        |         5 |        13 |
 | Stealth                     | REF      |   3/10 |         0 |         8 |
-| Mechanics                   | TECH     |  10/40 |         4 |         8 |
+| Mechanics                   | TECH     |  11/40 |         4 |         8 |
 
 
 Equipment

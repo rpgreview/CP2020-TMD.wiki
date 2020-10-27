@@ -18,7 +18,7 @@ Derived Stats:
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Family                      | EMP      |   4/60 |         6 |        11 |
 | Authority                   | COOL     |   3/10 |    LOCKED |           |
-| Interfacing                 | INT      |    2/9 |    LOCKED |           |
+| Interfacing                 | INT      |    4/9 |    LOCKED |           |
 | Endurance                   | BODY     |   1/10 |         3 |        11 |
 | Strength Feat               | BODY     |        |         1 |         9 |
 | Swimming                    | BODY     |        |         1 |         9 |
@@ -26,7 +26,7 @@ Derived Stats:
 | Animal Handling             | EMP      |        |         2 |         7 |
 | Human Perception            | EMP      |   3/40 |         4 |         9 |
 | Leadership                  | EMP      |   4/20 |         2 |         7 |
-| Awareness/Notice            | INT      |   6/70 |         7 |   13 (15) |
+| Awareness/Notice            | INT      |   9/70 |         7 |   13 (15) |
 | Hide/Evasion                | INT      |        |         3 |         9 |
 | Literature & Criticism      | INT      |   2/20 |         2 |         8 |
 | Mathematics                 | INT      |        |         2 |         8 |
@@ -34,9 +34,10 @@ Derived Stats:
 | Athletics                   | REF      |   2/30 |         3 |   11 (10) |
 | Dodge/Escape                | REF      |        |         4 |   12 (11) |
 | Drive                       | REF      |   6/50 |         5 |   13 (14) |
-| Martial Arts (Boxing)       | REF      |        |         5 |   13 (12) |
+| Martial Arts (Boxing)       | REF      |   4/50 |         5 |   13 (12) |
 | Martial Arts (Wrestling)    | REF      |        |         4 |   12 (11) |
 | Martial Arts (any)          |          |      3 |           |           |
+| Motorcycle                  | REF      |   3/10 |         0 |     8 (7) |
 | Rifle                       | REF      |  10/50 |         5 |   13 (15) |
 | Stealth                     | REF      |   3/40 |         4 |   12 (11) |
 | Mechanics                   | TECH     |    MAX |        10 |        18 |
