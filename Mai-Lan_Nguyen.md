@@ -17,7 +17,7 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Charismatic Leadership      | EMP      |  11/80 |         8 |        13 |
-| Authority                   | COOL     |   1/10 |    LOCKED |           |
+| Authority                   | COOL     |   2/10 |    LOCKED |           |
 | Interfacing                 | INT      |   5/10 |    LOCKED |           |
 | Swimming                    | BODY     |        |         1 |         7 |
 | Personal Grooming           | ATTR     |   4/40 |         4 |        11 |
@@ -30,7 +30,7 @@ Derived Stats:
 | Persuasion                  | EMP      |   3/50 |         5 |        10 |
 | Seduction                   | EMP      |   4/40 |         4 |         9 |
 | Social                      | EMP      |   5/30 |         3 |         8 |
-| Awareness/Notice            | INT      |  13/60 |         6 |   11 (13) |
+| Awareness/Notice            | INT      |  15/60 |         6 |   11 (13) |
 | Composition                 | INT      |        |         5 |        10 |
 | Cyberculture                | INT      |        |         2 |         7 |
 | Hide/Evade                  | INT      |   2/20 |         2 |         7 |
@@ -43,7 +43,7 @@ Derived Stats:
 | Driving                     | REF      |   1/10 |         1 |        10 |
 | Handgun                     | REF      |   5/20 |         2 |        11 |
 | Martial Arts (Tae Kwon Do)  | REF      |  5/120 |         3 |        12 |
-| Motorcycle                  | REF      |   4/30 |         3 |        12 |
+| Motorcycle                  | REF      |   6/30 |         3 |        12 |
 | Stealth                     | REF      |   3/20 |         2 |        11 |
 | Photo & Film                | TECH     |   1/10 |         0 |         8 |
 | Pick Pocket                 | TECH     |        |         3 |        11 |

@@ -16,17 +16,17 @@ Derived Stats:
 
 | **Skills**            | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                  | ----     | ---:   | ---:      | ---:      |
-| Combat Sense          | INT      |  23/90 |         9 |        11 |
-| Authority             | COOL     |   3/10 |    LOCKED |           |
+| Combat Sense          | INT      |  27/90 |         9 |        12 |
+| Authority             | COOL     |   4/10 |    LOCKED |           |
 | Interfacing           | INT      |   4/10 |    LOCKED |           |
 | Endurance             | BODY     |   1/40 |         4 |        12 |
 | Intimidate            | COOL     |        |         2 |        11 |
 | Resist Torture/Drugs  | COOL     |        |         2 |        11 |
 | Streetwise            | COOL     |   2/10 |         0 |         9 |
 | Human Perception      | EMP      |   3/10 |         0 |     6 (5) |
-| Hide/Evade            | INT      |   7/20 |         2 |         4 |
-| Language: Tongan      | INT      |        |         7 |         9 |
-| Shadow/Track          | INT      |   2/20 |         2 |         4 |
+| Hide/Evade            | INT      |   7/20 |         2 |         5 |
+| Language: Tongan      | INT      |        |         7 |        10 |
+| Shadow/Track          | INT      |   2/20 |         2 |         5 |
 | Athletics             | REF      |   2/20 |         2 |        11 |
 | Dodge & Escape        | REF      |   3/20 |         2 |        11 |
 | Handgun               | REF      |        |         6 |   15 (17) |
@@ -34,7 +34,7 @@ Derived Stats:
 | Martial Arts (BJJ)    | REF      |  11/80 |         8 |        17 |
 | Martial Arts (Any)    |          |      3 |           |           |
 | Melee                 | REF      |   6/20 |         2 |        11 |
-| Motorcycle            | REF      |   5/70 |         7 |   16 (18) |
+| Motorcycle            | REF      |   7/70 |         7 |   16 (18) |
 | Rifle                 | REF      |   9/40 |         4 |   13 (15) |
 | Stealth               | REF      |   4/20 |         2 |        11 |
 | SMG                   | REF      |        |         2 |   11 (13) |

@@ -25,7 +25,7 @@ Derived Stats:
 | Streetwise                  | COOL     |   2/30 |         3 |         8 |
 | Human Perception            | EMP      |   8/50 |         5 |   13 (12) |
 | Social                      | EMP      |   2/10 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |  18/30 |         3 |        10 |
+| Awareness/Notice            | INT      |  20/30 |         3 |        10 |
 | Hide/Evade                  | INT      |   2/10 |         0 |         7 |
 | Law & Criminology           | INT      |   3/40 |         4 |        11 |
 | Library Search              | INT      |   3/70 |         7 |        14 |
@@ -41,7 +41,7 @@ Derived Stats:
 | Martial Arts: Wrestling     | REF      |        |         3 |        11 |
 | Martial Arts: Any           |          |      2 |           |           |
 | Melee                       | REF      |        |         3 |        11 |
-| Motorcycle                  | REF      |   4/30 |         3 |        11 |
+| Motorcycle                  | REF      |   6/30 |         3 |        11 |
 | Rifle                       | REF      |        |         5 |        13 |
 | Stealth                     | REF      |   3/10 |         0 |         8 |
 | Mechanics                   | TECH     |  11/40 |         4 |         8 |
