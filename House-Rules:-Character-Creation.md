@@ -79,6 +79,8 @@ We will modify Encumberance Values (EV) according to Body Type:
 Furthermore, rather than calculating Effective REF as `REF - EV`, we will use `REF x (10-EV)/10`, i.e. REF is scaled rather than simply subtracted.
 Thus a character with low REF can still wear a significant amount of Armour, whereas a character specialising in high REF may prefer to eschew armour.
 
+(Round the final scaled `REF` up so that very light armour doesn't impose an immediate encumbrance hit.)
+
 
 ### Everyone is born 100 percent human
 
