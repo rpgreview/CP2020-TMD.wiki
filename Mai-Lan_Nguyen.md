@@ -7,7 +7,7 @@ Mai-Lan Nguyễn
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 7        | 6        | 7        | 9 (5)   | 5       | 9       | 8        | 9        | 6        |
+| 7        | 7        | 7        | 9 (5)   | 5       | 9       | 8        | 9        | 6        |
 
 Derived Stats:
 * Run 18
@@ -23,8 +23,8 @@ Derived Stats:
 | Personal Grooming           | ATTR     |   4/40 |         4 |        11 |
 | Posing & Making an Entrance | ATTR     |   2/40 |         4 |        11 |
 | Endurance                   | BODY     |   1/10 |         0 |         7 |
-| Intimidate                  | COOL     |        |         1 |         7 |
-| Streetwise                  | COOL     |        |         4 |        10 |
+| Intimidate                  | COOL     |        |         1 |         8 |
+| Streetwise                  | COOL     |        |         4 |        11 |
 | Animal Handling             | EMP      |        |         1 |         6 |
 | Human Perception            | EMP      |  10/30 |         3 |         8 |
 | Persuasion                  | EMP      |   3/50 |         5 |        10 |

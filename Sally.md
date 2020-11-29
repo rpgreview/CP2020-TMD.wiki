@@ -7,7 +7,7 @@ Branca Maria (Sally)
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 5 (7)    | 10       | 5        | 5 (3)   | 10      | 10      | 5        | 6        | 5        |
+| 5 (7)    | 10       | 5        | 5 (3)   | 10      | 10      | 6        | 6        | 5        |
 
 Derived Stats:
 * Run 15
@@ -43,8 +43,8 @@ Derived Stats:
 | Motorcycle              | REF       |   6/30 |         3 |   13 (15) |
 | Pilot (Gyro)            | REF       |   2/10 |         0 |        10 |
 | Stealth                 | REF       |   3/30 |         3 |        13 |
-| Mechanics               | TECH      |   3/10 |         0 |         5 |
-| Systems Admin           | TECH      |   1/21 |         3 |         8 |
+| Mechanics               | TECH      |   3/10 |         0 |         6 |
+| Systems Admin           | TECH      |   1/21 |         3 |         9 |
 
 
 Gear

@@ -3,7 +3,7 @@
 
 | **Role**  | **Age** | **Ethnic origin** | **Gender**  |
 | ----      | ----    | ----              | ----        |
-| Nomad     |         |                   |             |
+| Nomad     |         | Sudanese          |             |
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
