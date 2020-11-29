@@ -7,7 +7,7 @@
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 8        | 8        | 7        | 8 (5)   | 6       | 8 (7)   | 8        | 9        | 7        |
+| 8        | 8        | 7        | 8 (5)   | 7       | 8 (7)   | 8        | 9        | 7        |
 
 Derived Stats:
 * Run 21
@@ -26,11 +26,11 @@ Derived Stats:
 | Animal Handling             | EMP      |        |         2 |         7 |
 | Human Perception            | EMP      |   3/40 |         4 |         9 |
 | Leadership                  | EMP      |   4/20 |         2 |         7 |
-| Awareness/Notice            | INT      |  13/70 |         7 |   13 (15) |
-| Hide/Evasion                | INT      |        |         3 |         9 |
-| Literature & Criticism      | INT      |   2/20 |         2 |         8 |
-| Mathematics                 | INT      |        |         2 |         8 |
-| Wilderness Survival         | INT      |        |         4 |        10 |
+| Awareness/Notice            | INT      |  13/70 |         7 |   14 (16) |
+| Hide/Evasion                | INT      |        |         3 |        10 |
+| Literature & Criticism      | INT      |   2/20 |         2 |         9 |
+| Mathematics                 | INT      |        |         2 |         9 |
+| Wilderness Survival         | INT      |        |         4 |        11 |
 | Athletics                   | REF      |   2/30 |         3 |   11 (10) |
 | Dodge/Escape                | REF      |        |         4 |   12 (11) |
 | Drive                       | REF      |   6/50 |         5 |   13 (14) |
