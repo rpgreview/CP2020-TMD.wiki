@@ -18,31 +18,31 @@ Derived Stats:
 | **Skill**               | **Stat**  | **IP** | **Rank**  | **Total** |
 | ----                    | :---:     | ---:   | ---:      | ---:      |
 | Interface               | INT       |    MAX |        10 |        20 |
-| Authority               | COOL      |   3/10 |    LOCKED |           |
+| Authority               | COOL      |   4/10 |    LOCKED |           |
 | Endurance               | BODY      |   1/10 |         0 |     5 (7) |
 | Intimidate              | COOL      |        |         2 |        12 |
 | Oratory                 | COOL      |        |         3 |        13 |
 | Resist Torture/drugs    | COOL      |        |         3 |        13 |
-| Streetwise              | COOL      |   5/30 |         3 |        13 |
+| Streetwise              | COOL      |   7/30 |         3 |        13 |
 | Human Perception        | EMP       |   3/10 |         0 |     5 (3) |
 | Persuasion              | EMP       |        |         2 |     5 (3) |
-| Awareness/Notice        | INT       |  19/80 |         8 |   18 (20) |
+| Awareness/Notice        | INT       |  21/80 |         8 |   18 (20) |
 | Composition             | INT       |        |         7 |        17 |
 | Cyberculture            | INT       |   6/30 |         3 |        13 |
-| Hide/evade              | INT       |   2/50 |         5 |        15 |
+| Hide/evade              | INT       |   4/50 |         5 |        15 |
 | Library Search          | INT       |  12/70 |         7 |        17 |
 | Literature & Criticism  | INT       |        |         3 |        13 |
 | Mathematics             | INT       |   2/49 |         7 |        17 |
 | Physics                 | INT       |   3/20 |         2 |        12 |
 | Programming             | INT       |   5/30 |         3 |        13 |
-| Athletics               | REF       |   2/10 |         0 |        10 |
+| Athletics               | REF       |   5/10 |         0 |        10 |
 | Dodge                   | REF       |   2/10 |         0 |        10 |
 | Handgun                 | REF       |   2/30 |         3 |   13 (16) |
 | Martial Arts: Boxing    | REF       |   4/30 |         3 |        13 |
 | Martial Arts: Judo      | REF       |   3/30 |         3 |        13 |
 | Motorcycle              | REF       |   6/30 |         3 |   13 (15) |
 | Pilot (Gyro)            | REF       |   2/10 |         0 |        10 |
-| Stealth                 | REF       |   3/30 |         3 |        13 |
+| Stealth                 | REF       |   6/30 |         3 |        13 |
 | Mechanics               | TECH      |   3/10 |         0 |         6 |
 | Systems Admin           | TECH      |   1/21 |         3 |         9 |
 

@@ -22,13 +22,13 @@ Derived Stats:
 | Posing & Making an Entrance | ATTR     |   3/10 |         0 |         4 |
 | Endurance                   | BODY     |   1/10 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
-| Streetwise                  | COOL     |   2/30 |         3 |         8 |
+| Streetwise                  | COOL     |   4/30 |         3 |         8 |
 | Human Perception            | EMP      |   8/50 |         5 |   13 (12) |
 | Social                      | EMP      |   2/10 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |  20/30 |         3 |        10 |
-| Hide/Evade                  | INT      |   2/10 |         0 |         7 |
+| Awareness/Notice            | INT      |  22/30 |         3 |        10 |
+| Hide/Evade                  | INT      |   4/10 |         0 |         7 |
 | Law & Criminology           | INT      |   3/40 |         4 |        11 |
-| Library Search              | INT      |   3/70 |         7 |        14 |
+| Library Search              | INT      |   7/70 |         7 |        14 |
 | Mathematics                 | INT      |        |         3 |        10 |
 | Shadow/Track                | INT      |        |         4 |        11 |
 | Spanish                     | INT      |        |         2 |         9 |
@@ -41,7 +41,7 @@ Derived Stats:
 | Martial Arts: Wrestling     | REF      |        |         3 |        11 |
 | Martial Arts: Any           |          |      2 |           |           |
 | Melee                       | REF      |        |         3 |        11 |
-| Motorcycle                  | REF      |   6/30 |         3 |        11 |
+| Motorcycle                  | REF      |   8/30 |         3 |        11 |
 | Rifle                       | REF      |        |         5 |        13 |
 | Stealth                     | REF      |   3/10 |         0 |         8 |
 | Mechanics                   | TECH     |  11/40 |         4 |         8 |
