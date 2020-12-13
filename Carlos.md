@@ -7,7 +7,7 @@ Javier 'Carlos' Hernandes
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 5        | 5        | 4        | 8 (7)   | 7       | 8       | 4        | 5        | 4        |
+| 5        | 5        | 4        | 8 (7)   | 8       | 8       | 4        | 5        | 4        |
 
 Derived Stats:
 * Run 12
