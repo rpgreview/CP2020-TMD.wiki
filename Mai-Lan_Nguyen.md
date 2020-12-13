@@ -17,7 +17,7 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Charismatic Leadership      | EMP      |  11/80 |         8 |        13 |
-| Authority                   | COOL     |   4/10 |    LOCKED |           |
+| Authority                   | COOL     |   5/10 |    LOCKED |           |
 | Interfacing                 | INT      |   5/10 |    LOCKED |           |
 | Swimming                    | BODY     |        |         1 |         7 |
 | Personal Grooming           | ATTR     |   4/40 |         4 |        11 |
@@ -26,11 +26,12 @@ Derived Stats:
 | Intimidate                  | COOL     |        |         1 |         8 |
 | Streetwise                  | COOL     |   2/40 |         4 |        11 |
 | Animal Handling             | EMP      |        |         1 |         6 |
-| Human Perception            | EMP      |  10/30 |         3 |         8 |
+| Human Perception            | EMP      |  13/30 |         3 |         8 |
+| Leadership                  | EMP      |   1/10 |         0 |         5 |
 | Persuasion                  | EMP      |   3/50 |         5 |        10 |
 | Seduction                   | EMP      |   4/40 |         4 |         9 |
 | Social                      | EMP      |   5/30 |         3 |         8 |
-| Awareness/Notice            | INT      |  17/60 |         6 |   11 (13) |
+| Awareness/Notice            | INT      |  20/60 |         6 |   11 (13) |
 | Composition                 | INT      |        |         5 |        10 |
 | Cyberculture                | INT      |        |         2 |         7 |
 | Hide/Evade                  | INT      |   2/20 |         2 |         7 |
@@ -41,14 +42,14 @@ Derived Stats:
 | Athletics                   | REF      |   3/20 |         2 |        11 |
 | Dance                       | REF      |   4/20 |         2 |        11 |
 | Driving                     | REF      |   1/10 |         1 |        10 |
-| Handgun                     | REF      |   5/20 |         2 |        11 |
+| Handgun                     | REF      |   7/20 |         2 |        11 |
 | Martial Arts (Tae Kwon Do)  | REF      |  5/120 |         3 |        12 |
 | Motorcycle                  | REF      |   8/30 |         3 |        12 |
 | Stealth                     | REF      |   3/20 |         2 |        11 |
 | Photo & Film                | TECH     |   1/10 |         0 |         8 |
 | Pick Pocket                 | TECH     |        |         3 |        11 |
 | Play Instrument             | TECH     |   4/50 |         5 |        13 |
-| Mechanics                   | TECH     |   8/10 |         0 |         8 |
+| Mechanics                   | TECH     |   0/10 |         1 |         9 |
 
 
 Gear

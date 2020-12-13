@@ -17,16 +17,16 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Family                      | EMP      |  14/60 |         6 |        11 |
-| Authority                   | COOL     |   6/10 |    LOCKED |           |
+| Authority                   | COOL     |   7/10 |    LOCKED |           |
 | Interfacing                 | INT      |    5/9 |    LOCKED |           |
 | Endurance                   | BODY     |   1/10 |         3 |        11 |
 | Strength Feat               | BODY     |        |         1 |         9 |
 | Swimming                    | BODY     |        |         1 |         9 |
 | Streetwise                  | COOL     |   5/10 |         0 |         8 |
 | Animal Handling             | EMP      |        |         2 |         7 |
-| Human Perception            | EMP      |   3/40 |         4 |         9 |
+| Human Perception            | EMP      |   6/40 |         4 |         9 |
 | Leadership                  | EMP      |   4/20 |         2 |         7 |
-| Awareness/Notice            | INT      |  15/70 |         7 |   14 (16) |
+| Awareness/Notice            | INT      |  18/70 |         7 |   14 (16) |
 | Hide/Evasion                | INT      |        |         3 |        10 |
 | Literature & Criticism      | INT      |   2/20 |         2 |         9 |
 | Mathematics                 | INT      |        |         2 |         9 |
@@ -35,7 +35,7 @@ Derived Stats:
 | Dodge/Escape                | REF      |        |         4 |   12 (11) |
 | Drive                       | REF      |   6/50 |         5 |   13 (14) |
 | Martial Arts (Boxing)       | REF      |   4/50 |         5 |   13 (12) |
-| Martial Arts (Wrestling)    | REF      |        |         4 |   12 (11) |
+| Martial Arts (Wrestling)    | REF      |   3/40 |         4 |   12 (11) |
 | Martial Arts (any)          |          |      3 |           |           |
 | Motorcycle                  | REF      |   8/10 |         0 |     8 (7) |
 | Rifle                       | REF      |  10/50 |         5 |   13 (15) |

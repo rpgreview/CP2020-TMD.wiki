@@ -23,9 +23,9 @@ Derived Stats:
 | Endurance                   | BODY     |   1/10 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
 | Streetwise                  | COOL     |   4/30 |         3 |         8 |
-| Human Perception            | EMP      |   8/50 |         5 |   13 (12) |
+| Human Perception            | EMP      |  11/50 |         5 |   13 (12) |
 | Social                      | EMP      |   2/10 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |  22/30 |         3 |        11 |
+| Awareness/Notice            | INT      |  25/30 |         3 |        11 |
 | Hide/Evade                  | INT      |   4/10 |         0 |         8 |
 | Law & Criminology           | INT      |   3/40 |         4 |        12 |
 | Library Search              | INT      |   7/70 |         7 |        15 |
@@ -35,16 +35,16 @@ Derived Stats:
 | Athletics                   | REF      |   2/10 |         0 |         8 |
 | Dance                       | REF      |        |         1 |         9 |
 | Dodge                       | REF      |   2/60 |         6 |        14 |
-| Handgun                     | REF      |   6/70 |         7 |        15 |
+| Handgun                     | REF      |   8/70 |         7 |        15 |
 | Heavy Weapons               | REF      |        |         3 |        11 |
 | Martial Arts: Boxing        | REF      |   5/30 |         3 |        11 |
-| Martial Arts: Wrestling     | REF      |        |         3 |        11 |
+| Martial Arts: Wrestling     | REF      |   4/30 |         3 |        11 |
 | Martial Arts: Any           |          |      2 |           |           |
 | Melee                       | REF      |        |         3 |        11 |
 | Motorcycle                  | REF      |   8/30 |         3 |        11 |
 | Rifle                       | REF      |        |         5 |        13 |
-| Stealth                     | REF      |   3/10 |         0 |         8 |
-| Mechanics                   | TECH     |  11/40 |         4 |         8 |
+| Stealth                     | REF      |   5/10 |         0 |         8 |
+| Mechanics                   | TECH     |  13/40 |         4 |         8 |
 
 
 Equipment
