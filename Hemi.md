@@ -31,8 +31,7 @@ Derived Stats:
 | Dodge & Escape        | REF      |   3/20 |         2 |        11 |
 | Handgun               | REF      |        |         6 |   15 (17) |
 | Heavy Weapons         | REF      |        |         2 |   11 (13) |
-| Martial Arts (BJJ)    | REF      |  16/80 |         8 |        17 |
-| Martial Arts (Any)    |          |      3 |           |           |
+| Martial Arts (BJJ)    | REF      |  19/80 |         8 |        17 |
 | Melee                 | REF      |   9/20 |         2 |        11 |
 | Motorcycle            | REF      |   9/70 |         7 |   16 (18) |
 | Rifle                 | REF      |   9/40 |         4 |   13 (15) |
