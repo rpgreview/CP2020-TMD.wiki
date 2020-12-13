@@ -25,13 +25,13 @@ Derived Stats:
 | Streetwise                  | COOL     |   4/30 |         3 |         8 |
 | Human Perception            | EMP      |   8/50 |         5 |   13 (12) |
 | Social                      | EMP      |   2/10 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |  22/30 |         3 |        10 |
-| Hide/Evade                  | INT      |   4/10 |         0 |         7 |
-| Law & Criminology           | INT      |   3/40 |         4 |        11 |
-| Library Search              | INT      |   7/70 |         7 |        14 |
-| Mathematics                 | INT      |        |         3 |        10 |
-| Shadow/Track                | INT      |        |         4 |        11 |
-| Spanish                     | INT      |        |         2 |         9 |
+| Awareness/Notice            | INT      |  22/30 |         3 |        11 |
+| Hide/Evade                  | INT      |   4/10 |         0 |         8 |
+| Law & Criminology           | INT      |   3/40 |         4 |        12 |
+| Library Search              | INT      |   7/70 |         7 |        15 |
+| Mathematics                 | INT      |        |         3 |        11 |
+| Shadow/Track                | INT      |        |         4 |        12 |
+| Spanish                     | INT      |        |         2 |        10 |
 | Athletics                   | REF      |   2/10 |         0 |         8 |
 | Dance                       | REF      |        |         1 |         9 |
 | Dodge                       | REF      |   2/60 |         6 |        14 |
