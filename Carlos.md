@@ -29,6 +29,7 @@ Derived Stats:
 | Hide/Evade                  | INT      |   4/10 |         0 |         8 |
 | Law & Criminology           | INT      |   3/40 |         4 |        12 |
 | Library Search              | INT      |   7/70 |         7 |        15 |
+| Literature & Criticism      | INT      |   0/10 |         1 |         9 |
 | Mathematics                 | INT      |        |         3 |        11 |
 | Shadow/Track                | INT      |        |         4 |        12 |
 | Spanish                     | INT      |        |         2 |        10 |
