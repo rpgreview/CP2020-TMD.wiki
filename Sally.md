@@ -33,8 +33,8 @@ Derived Stats:
 | Library Search          | INT       |  12/70 |         7 |        17 |
 | Literature & Criticism  | INT       |        |         3 |        13 |
 | Mathematics             | INT       |   2/49 |         7 |        17 |
-| Physics                 | INT       |   3/20 |         2 |        12 |
-| Programming             | INT       |   5/30 |         3 |        13 |
+| Physics                 | INT       |   3/14 |         2 |        12 |
+| Programming             | INT       |   5/21 |         3 |        13 |
 | Shadow/Track            | INT       |   4/10 |         0 |        10 |
 | Athletics               | REF       |   5/10 |         0 |        10 |
 | Dodge                   | REF       |   2/10 |         0 |        10 |
