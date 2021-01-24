@@ -71,6 +71,28 @@ I.e. you could immediately raise two separate skills to three just by spending t
 These costs don't apply to IP expenditure when improving skills later in the game, since that already scales the cost by current skill level.
 
 
+Faster Learners
+====
+
+Masters Automatically Teach
+----
+
+Anyone who has maxed out their skill rank to 10 still earns IP for that skill.
+They might already be the best in the world, but others can benefit by observing the master at work.
+
+Effect: Surplus IP shall be roughly evenly distributed between any other characters who were watching while the master-level IP was earned.
+In cases where IP can't be distributed evenly, the remainder will be distributed in a fairly ad hoc way depending on factors such as who has the highest Statistic (therefore the most talent), or who has been showing the most interest in the skill.
+
+Reduced IP Cost
+----
+
+Instead of 10x the current rank, skill improvements shall cost 5x the _next_ rank.
+This makes it easier to open up new skills during the early campaign, and to see eventual improvement in high-end skills by the end of a one year campaign.
+
+This stacks with the benefits of Mathematics (discussed below).
+So, the (ahem) mathematics of skill improvements can become complicated; if in doubt, ask the GM.
+
+
 Skill List Modifications
 ====
 

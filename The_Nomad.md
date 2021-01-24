@@ -16,30 +16,30 @@ Derived Stats:
 
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
-| Family                      | EMP      |  14/60 |         6 |        11 |
-| Authority                   | COOL     |   7/10 |    LOCKED |           |
-| Interfacing                 | INT      |    5/9 |    LOCKED |           |
-| Endurance                   | BODY     |   1/10 |         3 |        11 |
+| Family                      | EMP      |  14/35 |         6 |        11 |
+| Authority                   | COOL     |   2/10 |         1 |         9 |
+| Interfacing                 | INT      |    5/5 |    LOCKED |           |
+| Endurance                   | BODY     |   1/20 |         3 |        11 |
 | Strength Feat               | BODY     |        |         1 |         9 |
 | Swimming                    | BODY     |        |         1 |         9 |
-| Streetwise                  | COOL     |   5/10 |         0 |         8 |
+| Streetwise                  | COOL     |   0/10 |         1 |         9 |
 | Animal Handling             | EMP      |        |         2 |         7 |
-| Human Perception            | EMP      |   6/40 |         4 |         9 |
-| Leadership                  | EMP      |   4/20 |         2 |         7 |
-| Awareness/Notice            | INT      |  18/70 |         7 |   14 (16) |
+| Human Perception            | EMP      |   6/25 |         4 |         9 |
+| Leadership                  | EMP      |   4/15 |         2 |         7 |
+| Awareness/Notice            | INT      |  18/40 |         7 |   14 (16) |
 | Hide/Evasion                | INT      |        |         3 |        10 |
-| Literature & Criticism      | INT      |   2/20 |         2 |         9 |
+| Literature & Criticism      | INT      |   2/15 |         2 |         9 |
 | Mathematics                 | INT      |        |         2 |         9 |
 | Wilderness Survival         | INT      |        |         4 |        11 |
-| Athletics                   | REF      |   2/30 |         3 |   11 (10) |
+| Athletics                   | REF      |   2/20 |         3 |   11 (10) |
 | Dodge/Escape                | REF      |        |         4 |   12 (11) |
-| Drive                       | REF      |   6/50 |         5 |   13 (14) |
-| Martial Arts (Boxing)       | REF      |   4/50 |         5 |   13 (12) |
-| Martial Arts (Wrestling)    | REF      |   3/40 |         4 |   12 (11) |
+| Drive                       | REF      |   6/30 |         5 |   13 (14) |
+| Martial Arts (Boxing)       | REF      |   4/30 |         5 |   13 (12) |
+| Martial Arts (Wrestling)    | REF      |   3/25 |         4 |   12 (11) |
 | Martial Arts (any)          |          |      3 |           |           |
-| Motorcycle                  | REF      |   8/10 |         0 |     8 (7) |
-| Rifle                       | REF      |  10/50 |         5 |   13 (15) |
-| Stealth                     | REF      |   3/40 |         4 |   12 (11) |
+| Motorcycle                  | REF      |   3/10 |         1 |     9 (8) |
+| Rifle                       | REF      |  10/30 |         5 |   13 (15) |
+| Stealth                     | REF      |   3/25 |         4 |   12 (11) |
 | Mechanics                   | TECH     |    MAX |        10 |        18 |
 
 

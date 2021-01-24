@@ -17,35 +17,35 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Authority                   | COOL     |    MAX |        10 |        15 |
-| Interfacing                 | INT      |    7/9 |    LOCKED |           |
+| Interfacing                 | INT      |    7/5 |    LOCKED |           |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
-| Posing & Making an Entrance | ATTR     |   3/10 |         0 |         4 |
-| Endurance                   | BODY     |   1/10 |         0 |         5 |
+| Posing & Making an Entrance | ATTR     |    3/5 |         0 |         4 |
+| Endurance                   | BODY     |    1/5 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
-| Streetwise                  | COOL     |   4/30 |         3 |         8 |
-| Human Perception            | EMP      |  11/50 |         5 |   13 (12) |
-| Social                      | EMP      |   2/10 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |  25/30 |         3 |        11 |
-| Hide/Evade                  | INT      |   4/10 |         0 |         8 |
-| Law & Criminology           | INT      |   3/40 |         4 |        12 |
-| Library Search              | INT      |   7/70 |         7 |        15 |
-| Literature & Criticism      | INT      |   0/10 |         1 |         9 |
+| Streetwise                  | COOL     |   4/20 |         3 |         8 |
+| Human Perception            | EMP      |  11/30 |         5 |   13 (12) |
+| Social                      | EMP      |    2/5 |         0 |     8 (7) |
+| Awareness/Notice            | INT      |   5/25 |         4 |        12 |
+| Hide/Evade                  | INT      |    4/5 |         0 |         8 |
+| Law & Criminology           | INT      |   3/25 |         4 |        12 |
+| Library Search              | INT      |   7/40 |         7 |        15 |
+| Literature & Criticism      | INT      |   5/10 |         1 |         9 |
 | Mathematics                 | INT      |        |         3 |        11 |
 | Shadow/Track                | INT      |        |         4 |        12 |
 | Spanish                     | INT      |        |         2 |        10 |
-| Athletics                   | REF      |   2/10 |         0 |         8 |
+| Athletics                   | REF      |    2/5 |         0 |         8 |
 | Dance                       | REF      |        |         1 |         9 |
-| Dodge                       | REF      |   2/60 |         6 |        14 |
-| Handgun                     | REF      |   8/70 |         7 |        15 |
+| Dodge                       | REF      |   2/35 |         6 |        14 |
+| Handgun                     | REF      |   8/40 |         7 |        15 |
 | Heavy Weapons               | REF      |        |         3 |        11 |
-| Martial Arts: Boxing        | REF      |   5/30 |         3 |        11 |
-| Martial Arts: Wrestling     | REF      |   4/30 |         3 |        11 |
+| Martial Arts: Boxing        | REF      |   5/20 |         3 |        11 |
+| Martial Arts: Wrestling     | REF      |   4/20 |         3 |        11 |
 | Martial Arts: Any           |          |      2 |           |           |
 | Melee                       | REF      |        |         3 |        11 |
-| Motorcycle                  | REF      |   8/30 |         3 |        11 |
+| Motorcycle                  | REF      |   8/20 |         3 |        11 |
 | Rifle                       | REF      |        |         5 |        13 |
-| Stealth                     | REF      |   5/10 |         0 |         8 |
-| Mechanics                   | TECH     |  13/40 |         4 |         8 |
+| Stealth                     | REF      |   0/10 |         1 |         9 |
+| Mechanics                   | TECH     |  13/25 |         4 |         8 |
 
 
 Equipment

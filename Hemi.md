@@ -16,30 +16,30 @@ Derived Stats:
 
 | **Skills**            | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                  | ----     | ---:   | ---:      | ---:      |
-| Combat Sense          | INT      |  31/90 |         9 |        12 |
-| Authority             | COOL     |   6/10 |    LOCKED |           |
-| Interfacing           | INT      |   4/10 |    LOCKED |           |
-| Endurance             | BODY     |   1/40 |         4 |        12 |
-| Intimidate            | COOL     |   2/20 |         2 |        11 |
+| Combat Sense          | INT      |  31/50 |         9 |        12 |
+| Authority             | COOL     |   1/10 |         1 |        10 |
+| Interfacing           | INT      |    4/5 |    LOCKED |           |
+| Endurance             | BODY     |   1/25 |         4 |        12 |
+| Intimidate            | COOL     |   2/15 |         2 |        11 |
 | Resist Torture/Drugs  | COOL     |        |         2 |        11 |
-| Streetwise            | COOL     |   8/10 |         0 |         9 |
-| Human Perception      | EMP      |   6/10 |         0 |     6 (5) |
-| Hide/Evade            | INT      |   9/20 |         2 |         5 |
+| Streetwise            | COOL     |   3/10 |         1 |        10 |
+| Human Perception      | EMP      |   1/10 |         1 |     7 (6) |
+| Hide/Evade            | INT      |   9/15 |         2 |         5 |
 | Language: Tongan      | INT      |        |         7 |        10 |
-| Shadow/Track          | INT      |   5/20 |         2 |         5 |
-| Athletics             | REF      |   2/20 |         2 |        11 |
-| Dodge & Escape        | REF      |   3/20 |         2 |        11 |
+| Shadow/Track          | INT      |   5/15 |         2 |         5 |
+| Athletics             | REF      |   2/15 |         2 |        11 |
+| Dodge & Escape        | REF      |   3/15 |         2 |        11 |
 | Handgun               | REF      |        |         6 |   15 (17) |
 | Heavy Weapons         | REF      |        |         2 |   11 (13) |
-| Martial Arts (BJJ)    | REF      |  19/80 |         8 |        17 |
-| Melee                 | REF      |   9/20 |         2 |        11 |
-| Motorcycle            | REF      |   9/70 |         7 |   16 (18) |
-| Rifle                 | REF      |   9/40 |         4 |   13 (15) |
-| Stealth               | REF      |   7/20 |         2 |        11 |
+| Martial Arts (BJJ)    | REF      |  19/45 |         8 |        17 |
+| Melee                 | REF      |   9/15 |         2 |        11 |
+| Motorcycle            | REF      |   9/40 |         7 |   16 (18) |
+| Rifle                 | REF      |   9/25 |         4 |   13 (15) |
+| Stealth               | REF      |   7/15 |         2 |        11 |
 | SMG                   | REF      |        |         2 |   11 (13) |
-| CyberTech             | TECH     |   8/20 |         2 |         4 |
+| CyberTech             | TECH     |   8/15 |         2 |         4 |
 | First Aid             | TECH     |        |         3 |         5 |
-| Mechanics             | TECH     |   3/10 |         0 |         2 |
+| Mechanics             | TECH     |    3/5 |         0 |         2 |
 | Weapons Tech          | TECH     |        |         2 |         4 |
 
 

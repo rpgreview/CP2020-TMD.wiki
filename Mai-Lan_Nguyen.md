@@ -16,40 +16,40 @@ Derived Stats:
 
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
-| Charismatic Leadership      | EMP      |  11/80 |         8 |        13 |
-| Authority                   | COOL     |   5/10 |    LOCKED |           |
-| Interfacing                 | INT      |   5/10 |    LOCKED |           |
+| Charismatic Leadership      | EMP      |  11/45 |         8 |        13 |
+| Authority                   | COOL     |   0/10 |         1 |         8 |
+| Interfacing                 | INT      |    5/5 |    LOCKED |           |
 | Swimming                    | BODY     |        |         1 |         7 |
-| Personal Grooming           | ATTR     |   4/40 |         4 |        11 |
-| Posing & Making an Entrance | ATTR     |   2/40 |         4 |        11 |
-| Endurance                   | BODY     |   1/10 |         0 |         7 |
+| Personal Grooming           | ATTR     |   4/25 |         4 |        11 |
+| Posing & Making an Entrance | ATTR     |   2/25 |         4 |        11 |
+| Endurance                   | BODY     |    1/5 |         0 |         7 |
 | Intimidate                  | COOL     |        |         1 |         8 |
-| Streetwise                  | COOL     |   2/40 |         4 |        11 |
+| Streetwise                  | COOL     |   2/25 |         4 |        11 |
 | Animal Handling             | EMP      |        |         1 |         6 |
-| Human Perception            | EMP      |  13/30 |         3 |         8 |
-| Leadership                  | EMP      |   1/10 |         0 |         5 |
-| Persuasion                  | EMP      |   3/50 |         5 |        10 |
-| Seduction                   | EMP      |   4/40 |         4 |         9 |
-| Social                      | EMP      |   5/30 |         3 |         8 |
-| Awareness/Notice            | INT      |  20/60 |         6 |   11 (13) |
+| Human Perception            | EMP      |  13/20 |         3 |         8 |
+| Leadership                  | EMP      |    1/5 |         0 |         5 |
+| Persuasion                  | EMP      |   3/30 |         5 |        10 |
+| Seduction                   | EMP      |   4/25 |         4 |         9 |
+| Social                      | EMP      |   5/20 |         3 |         8 |
+| Awareness/Notice            | INT      |  20/35 |         6 |   11 (13) |
 | Composition                 | INT      |        |         5 |        10 |
 | Cyberculture                | INT      |        |         2 |         7 |
-| Hide/Evade                  | INT      |   2/20 |         2 |         7 |
+| Hide/Evade                  | INT      |   2/15 |         2 |         7 |
 | Know Language: Cantonese    | INT      |        |         1 |         6 |
 | Know Language: French       | INT      |        |         1 |         6 |
 | Law & Criminology           | INT      |        |         1 |         6 |
-| Literature & Criticism      | INT      |   1/30 |         3 |         8 |
-| Athletics                   | REF      |   3/20 |         2 |        11 |
-| Dance                       | REF      |   4/20 |         2 |        11 |
+| Literature & Criticism      | INT      |   1/20 |         3 |         8 |
+| Athletics                   | REF      |   3/15 |         2 |        11 |
+| Dance                       | REF      |   4/15 |         2 |        11 |
 | Driving                     | REF      |   1/10 |         1 |        10 |
-| Handgun                     | REF      |   7/20 |         2 |        11 |
-| Martial Arts (Tae Kwon Do)  | REF      |  5/120 |         3 |        12 |
-| Motorcycle                  | REF      |   8/30 |         3 |        12 |
-| Stealth                     | REF      |   3/20 |         2 |        11 |
-| Photo & Film                | TECH     |   1/10 |         0 |         8 |
+| Handgun                     | REF      |   7/15 |         2 |        11 |
+| Martial Arts (Tae Kwon Do)  | REF      |   5/60 |         3 |        12 |
+| Motorcycle                  | REF      |   8/20 |         3 |        12 |
+| Stealth                     | REF      |   3/15 |         2 |        11 |
+| Photo & Film                | TECH     |    1/5 |         0 |         8 |
 | Pick Pocket                 | TECH     |        |         3 |        11 |
-| Play Instrument             | TECH     |   4/50 |         5 |        13 |
-| Mechanics                   | TECH     |   0/10 |         1 |         9 |
+| Play Instrument             | TECH     |   4/30 |         5 |        13 |
+| Mechanics                   | TECH     |   5/10 |         1 |         9 |
 
 
 Gear

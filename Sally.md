@@ -18,34 +18,34 @@ Derived Stats:
 | **Skill**               | **Stat**  | **IP** | **Rank**  | **Total** |
 | ----                    | :---:     | ---:   | ---:      | ---:      |
 | Interface               | INT       |    MAX |        10 |        20 |
-| Authority               | COOL      |   5/10 |    LOCKED |           |
-| Endurance               | BODY      |   1/10 |         0 |     5 (7) |
+| Authority               | COOL      |   0/10 |         1 |        11 |
+| Endurance               | BODY      |    1/5 |         0 |     5 (7) |
 | Intimidate              | COOL      |        |         2 |        12 |
 | Oratory                 | COOL      |        |         3 |        13 |
 | Resist Torture/drugs    | COOL      |        |         3 |        13 |
-| Streetwise              | COOL      |   7/30 |         3 |        13 |
-| Human Perception        | EMP       |   6/10 |         0 |     5 (3) |
+| Streetwise              | COOL      |   7/20 |         3 |        13 |
+| Human Perception        | EMP       |   1/10 |         1 |     6 (4) |
 | Persuasion              | EMP       |        |         2 |     5 (3) |
-| Awareness/Notice        | INT       |  25/80 |         8 |   18 (20) |
+| Awareness/Notice        | INT       |  25/45 |         8 |   18 (20) |
 | Composition             | INT       |        |         7 |        17 |
-| Cyberculture            | INT       |   6/30 |         3 |        13 |
-| Hide/Evade              | INT       |   7/50 |         5 |        15 |
-| Library Search          | INT       |  12/70 |         7 |        17 |
+| Cyberculture            | INT       |   6/20 |         3 |        13 |
+| Hide/Evade              | INT       |   7/30 |         5 |        15 |
+| Library Search          | INT       |  12/40 |         7 |        17 |
 | Literature & Criticism  | INT       |        |         3 |        13 |
-| Mathematics             | INT       |   2/49 |         7 |        17 |
-| Physics                 | INT       |   3/14 |         2 |        12 |
-| Programming             | INT       |   5/21 |         3 |        13 |
-| Shadow/Track            | INT       |   4/10 |         0 |        10 |
-| Athletics               | REF       |   5/10 |         0 |        10 |
-| Dodge                   | REF       |   2/10 |         0 |        10 |
-| Handgun                 | REF       |   2/30 |         3 |   13 (16) |
-| Martial Arts: Boxing    | REF       |   4/30 |         3 |        13 |
-| Martial Arts: Judo      | REF       |   3/30 |         3 |        13 |
-| Motorcycle              | REF       |   6/30 |         3 |   13 (15) |
-| Pilot (Gyro)            | REF       |   2/10 |         0 |        10 |
-| Stealth                 | REF       |  10/30 |         3 |        13 |
-| Mechanics               | TECH      |   3/10 |         0 |         6 |
-| Systems Admin           | TECH      |   1/21 |         3 |         9 |
+| Mathematics             | INT       |   2/28 |         7 |        17 |
+| Physics                 | INT       |   3/11 |         2 |        12 |
+| Programming             | INT       |   5/14 |         3 |        13 |
+| Shadow/Track            | INT       |    4/5 |         0 |        10 |
+| Athletics               | REF       |   0/10 |         1 |        11 |
+| Dodge                   | REF       |    2/5 |         0 |        10 |
+| Handgun                 | REF       |   2/20 |         3 |   13 (16) |
+| Martial Arts: Boxing    | REF       |   4/20 |         3 |        13 |
+| Martial Arts: Judo      | REF       |   3/20 |         3 |        13 |
+| Motorcycle              | REF       |   6/20 |         3 |   13 (15) |
+| Pilot (Gyro)            | REF       |    2/5 |         0 |        10 |
+| Stealth                 | REF       |  10/20 |         3 |        13 |
+| Mechanics               | TECH      |    3/5 |         0 |         6 |
+| Systems Admin           | TECH      |   1/14 |         3 |         9 |
 
 
 Gear
