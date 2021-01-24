@@ -74,6 +74,7 @@ Weapons:
 * Militech Crusher SSG -1/-3 3D6/1D6+2 6/2 (special range: CB1 p42)
 * Nova .338 CityGun +1, 3D6, 7/3, 50m
 * Drug-a-Thug combat syringe (CB2 p45)
+* Stein & Wasserman Tri-Star revolver (CB2): 3x 2d6 slugs, 50m
 
 Misc:
 * Clothes

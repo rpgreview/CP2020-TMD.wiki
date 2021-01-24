@@ -58,6 +58,7 @@ Weapons:
 * Colt AMT Model 2000 w/ smartlink
 * Smith & Wesson Magnum w/ smartlink
 * Styer Aug w/ smartlink
+* Monochete (3D6)
 * Knife
 * Knuckledusters
 * Incendiary ammo
