@@ -22,10 +22,10 @@ Derived Stats:
 | Posing & Making an Entrance | ATTR     |    3/5 |         0 |         4 |
 | Endurance                   | BODY     |    1/5 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
-| Streetwise                  | COOL     |   4/20 |         3 |         8 |
-| Human Perception            | EMP      |  11/30 |         5 |   13 (12) |
+| Streetwise                  | COOL     |   6/20 |         3 |         8 |
+| Human Perception            | EMP      |  15/30 |         5 |   13 (12) |
 | Social                      | EMP      |    2/5 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |   5/25 |         4 |        12 |
+| Awareness/Notice            | INT      |   8/25 |         4 |        12 |
 | Hide/Evade                  | INT      |    4/5 |         0 |         8 |
 | Law & Criminology           | INT      |   3/25 |         4 |        12 |
 | Library Search              | INT      |   7/40 |         7 |        15 |

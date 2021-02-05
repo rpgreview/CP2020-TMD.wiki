@@ -23,10 +23,10 @@ Derived Stats:
 | Intimidate              | COOL      |        |         2 |        12 |
 | Oratory                 | COOL      |        |         3 |        13 |
 | Resist Torture/drugs    | COOL      |        |         3 |        13 |
-| Streetwise              | COOL      |   7/20 |         3 |        13 |
+| Streetwise              | COOL      |   9/20 |         3 |        13 |
 | Human Perception        | EMP       |   1/10 |         1 |     6 (4) |
 | Persuasion              | EMP       |        |         2 |     5 (3) |
-| Awareness/Notice        | INT       |  25/45 |         8 |   18 (20) |
+| Awareness/Notice        | INT       |  31/45 |         8 |   18 (20) |
 | Composition             | INT       |        |         7 |        17 |
 | Cyberculture            | INT       |   6/20 |         3 |        13 |
 | Hide/Evade              | INT       |   7/30 |         5 |        15 |

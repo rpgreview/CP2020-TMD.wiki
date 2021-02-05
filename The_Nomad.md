@@ -16,7 +16,7 @@ Derived Stats:
 
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
-| Family                      | EMP      |  14/35 |         6 |        11 |
+| Family                      | EMP      |  20/35 |         6 |        11 |
 | Authority                   | COOL     |   2/10 |         1 |         9 |
 | Interfacing                 | INT      |    5/5 |    LOCKED |           |
 | Endurance                   | BODY     |   1/20 |         3 |        11 |
@@ -25,8 +25,8 @@ Derived Stats:
 | Streetwise                  | COOL     |   0/10 |         1 |         9 |
 | Animal Handling             | EMP      |        |         2 |         7 |
 | Human Perception            | EMP      |   6/25 |         4 |         9 |
-| Leadership                  | EMP      |   4/15 |         2 |         7 |
-| Awareness/Notice            | INT      |  18/40 |         7 |   14 (16) |
+| Leadership                  | EMP      |   6/15 |         2 |         7 |
+| Awareness/Notice            | INT      |  21/40 |         7 |   14 (16) |
 | Hide/Evasion                | INT      |        |         3 |        10 |
 | Literature & Criticism      | INT      |   2/15 |         2 |         9 |
 | Mathematics                 | INT      |        |         2 |         9 |
