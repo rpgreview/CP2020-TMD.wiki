@@ -18,15 +18,16 @@ Derived Stats:
 | **Skill**               | **Stat**  | **IP** | **Rank**  | **Total** |
 | ----                    | :---:     | ---:   | ---:      | ---:      |
 | Interface               | INT       |    MAX |        10 |        20 |
-| Authority               | COOL      |   0/10 |         1 |        11 |
+| Authority               | COOL      |   8/10 |         1 |        11 |
 | Endurance               | BODY      |    1/5 |         0 |     5 (7) |
 | Intimidate              | COOL      |        |         2 |        12 |
 | Oratory                 | COOL      |        |         3 |        13 |
 | Resist Torture/drugs    | COOL      |        |         3 |        13 |
 | Streetwise              | COOL      |   9/20 |         3 |        13 |
 | Human Perception        | EMP       |   1/10 |         1 |     6 (4) |
+| Leadership              | EMP       |    2/5 |         0 |     5 (3) |
 | Persuasion              | EMP       |        |         2 |     5 (3) |
-| Awareness/Notice        | INT       |  31/45 |         8 |   18 (20) |
+| Awareness/Notice        | INT       |  35/45 |         8 |   18 (20) |
 | Composition             | INT       |        |         7 |        17 |
 | Cyberculture            | INT       |   6/20 |         3 |        13 |
 | Hide/Evade              | INT       |   7/30 |         5 |        15 |
@@ -38,10 +39,10 @@ Derived Stats:
 | Shadow/Track            | INT       |    4/5 |         0 |        10 |
 | Athletics               | REF       |   0/10 |         1 |        11 |
 | Dodge                   | REF       |    2/5 |         0 |        10 |
-| Handgun                 | REF       |   2/20 |         3 |   13 (16) |
+| Handgun                 | REF       |   3/20 |         3 |   13 (16) |
 | Martial Arts: Boxing    | REF       |   4/20 |         3 |        13 |
 | Martial Arts: Judo      | REF       |   3/20 |         3 |        13 |
-| Motorcycle              | REF       |   6/20 |         3 |   13 (15) |
+| Motorcycle              | REF       |   8/20 |         3 |   13 (15) |
 | Pilot (Gyro)            | REF       |    2/5 |         0 |        10 |
 | Stealth                 | REF       |  10/20 |         3 |        13 |
 | Mechanics               | TECH      |    3/5 |         0 |         6 |

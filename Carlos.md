@@ -23,12 +23,13 @@ Derived Stats:
 | Endurance                   | BODY     |    1/5 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
 | Streetwise                  | COOL     |   6/20 |         3 |         8 |
-| Human Perception            | EMP      |  15/30 |         5 |   13 (12) |
+| Human Perception            | EMP      |  19/30 |         5 |   13 (12) |
+| Leadership                  | EMP      |    1/5 |         0 |     8 (7) |
 | Social                      | EMP      |    2/5 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |   8/25 |         4 |        12 |
+| Awareness/Notice            | INT      |  12/25 |         4 |        12 |
 | Hide/Evade                  | INT      |    4/5 |         0 |         8 |
-| Law & Criminology           | INT      |   3/25 |         4 |        12 |
-| Library Search              | INT      |   7/40 |         7 |        15 |
+| Law & Criminology           | INT      |   7/25 |         4 |        12 |
+| Library Search              | INT      |  11/40 |         7 |        15 |
 | Literature & Criticism      | INT      |   5/10 |         1 |         9 |
 | Mathematics                 | INT      |        |         3 |        11 |
 | Shadow/Track                | INT      |        |         4 |        12 |
@@ -36,13 +37,13 @@ Derived Stats:
 | Athletics                   | REF      |    2/5 |         0 |         8 |
 | Dance                       | REF      |        |         1 |         9 |
 | Dodge                       | REF      |   2/35 |         6 |        14 |
-| Handgun                     | REF      |   8/40 |         7 |        15 |
+| Handgun                     | REF      |  11/40 |         7 |        15 |
 | Heavy Weapons               | REF      |        |         3 |        11 |
 | Martial Arts: Boxing        | REF      |   5/20 |         3 |        11 |
 | Martial Arts: Wrestling     | REF      |   4/20 |         3 |        11 |
 | Martial Arts: Any           |          |      2 |           |           |
 | Melee                       | REF      |        |         3 |        11 |
-| Motorcycle                  | REF      |   8/20 |         3 |        11 |
+| Motorcycle                  | REF      |  12/20 |         3 |        11 |
 | Rifle                       | REF      |        |         5 |        13 |
 | Stealth                     | REF      |   0/10 |         1 |         9 |
 | Mechanics                   | TECH     |  13/25 |         4 |         8 |

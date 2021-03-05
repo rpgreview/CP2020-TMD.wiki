@@ -17,16 +17,16 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Family                      | EMP      |  20/35 |         6 |        11 |
-| Authority                   | COOL     |   2/10 |         1 |         9 |
+| Authority                   | COOL     |   9/10 |         1 |         9 |
 | Interfacing                 | INT      |    5/5 |    LOCKED |           |
 | Endurance                   | BODY     |   1/20 |         3 |        11 |
 | Strength Feat               | BODY     |        |         1 |         9 |
 | Swimming                    | BODY     |        |         1 |         9 |
 | Streetwise                  | COOL     |   0/10 |         1 |         9 |
 | Animal Handling             | EMP      |        |         2 |         7 |
-| Human Perception            | EMP      |   6/25 |         4 |         9 |
+| Human Perception            | EMP      |   9/25 |         4 |         9 |
 | Leadership                  | EMP      |   6/15 |         2 |         7 |
-| Awareness/Notice            | INT      |  21/40 |         7 |   14 (16) |
+| Awareness/Notice            | INT      |  27/40 |         7 |   14 (16) |
 | Hide/Evasion                | INT      |        |         3 |        10 |
 | Literature & Criticism      | INT      |   2/15 |         2 |         9 |
 | Mathematics                 | INT      |        |         2 |         9 |
@@ -37,7 +37,7 @@ Derived Stats:
 | Martial Arts (Boxing)       | REF      |   4/30 |         5 |   13 (12) |
 | Martial Arts (Wrestling)    | REF      |   3/25 |         4 |   12 (11) |
 | Martial Arts (any)          |          |      3 |           |           |
-| Motorcycle                  | REF      |   3/10 |         1 |     9 (8) |
+| Motorcycle                  | REF      |   5/10 |         1 |     9 (8) |
 | Rifle                       | REF      |  10/30 |         5 |   13 (15) |
 | Stealth                     | REF      |   3/25 |         4 |   12 (11) |
 | Mechanics                   | TECH     |    MAX |        10 |        18 |
