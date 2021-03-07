@@ -16,7 +16,7 @@ Derived Stats:
 
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
-| Charismatic Leadership      | EMP      |  11/45 |         8 |        13 |
+| Charismatic Leadership      | EMP      |  15/45 |         8 |        13 |
 | Authority                   | COOL     |   5/10 |         1 |         8 |
 | Interfacing                 | INT      |    5/5 |    LOCKED |           |
 | Swimming                    | BODY     |        |         1 |         7 |
@@ -27,7 +27,6 @@ Derived Stats:
 | Streetwise                  | COOL     |   8/25 |         4 |        11 |
 | Animal Handling             | EMP      |        |         1 |         6 |
 | Human Perception            | EMP      |  13/20 |         3 |         8 |
-| Leadership                  | EMP      |    4/5 |         0 |         5 |
 | Persuasion                  | EMP      |   3/30 |         5 |        10 |
 | Seduction                   | EMP      |   4/25 |         4 |         9 |
 | Social                      | EMP      |   5/20 |         3 |         8 |
