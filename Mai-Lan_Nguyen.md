@@ -16,21 +16,22 @@ Derived Stats:
 
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
-| Charismatic Leadership      | EMP      |  15/45 |         8 |        13 |
-| Authority                   | COOL     |   5/10 |         1 |         8 |
-| Interfacing                 | INT      |    5/5 |    LOCKED |           |
+| Charismatic Leadership      | EMP      |  21/45 |         8 |        13 |
+| Authority                   | COOL     |   9/10 |         1 |         8 |
+| Interfacing                 | INT      |    6/5 |    LOCKED |           |
 | Swimming                    | BODY     |        |         1 |         7 |
 | Personal Grooming           | ATTR     |   4/25 |         4 |        11 |
 | Posing & Making an Entrance | ATTR     |   2/25 |         4 |        11 |
 | Endurance                   | BODY     |    1/5 |         0 |         7 |
 | Intimidate                  | COOL     |        |         1 |         8 |
+| Resist Torture/Drugs        | COOL     |    4/5 |         0 |         7 |
 | Streetwise                  | COOL     |   8/25 |         4 |        11 |
-| Animal Handling             | EMP      |        |         1 |         6 |
+| Animal Handling             | EMP      |   1/10 |         1 |         6 |
 | Human Perception            | EMP      |  13/20 |         3 |         8 |
 | Persuasion                  | EMP      |   3/30 |         5 |        10 |
 | Seduction                   | EMP      |   4/25 |         4 |         9 |
 | Social                      | EMP      |   5/20 |         3 |         8 |
-| Awareness/Notice            | INT      |  24/35 |         6 |   11 (13) |
+| Awareness/Notice            | INT      |  29/35 |         6 |   11 (13) |
 | Composition                 | INT      |        |         5 |        10 |
 | Cyberculture                | INT      |        |         2 |         7 |
 | Hide/Evade                  | INT      |   2/15 |         2 |         7 |
@@ -44,7 +45,7 @@ Derived Stats:
 | Handgun                     | REF      |   7/15 |         2 |        11 |
 | Martial Arts (Tae Kwon Do)  | REF      |   5/60 |         3 |        12 |
 | Motorcycle                  | REF      |  10/20 |         3 |        12 |
-| Stealth                     | REF      |   3/15 |         2 |        11 |
+| Stealth                     | REF      |   6/15 |         2 |        11 |
 | Photo & Film                | TECH     |    1/5 |         0 |         8 |
 | Pick Pocket                 | TECH     |        |         3 |        11 |
 | Play Instrument             | TECH     |   4/30 |         5 |        13 |

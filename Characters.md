@@ -5,4 +5,4 @@ Player Characters
 * [Mai-Lan Nguyen the Rocker](Mai-Lan_Nguyen)
 * [Sally the Netrunner](Sally)
 * [Carlos the Cop](Carlos)
-* ["The Nomad"](The_Nomad)
+* [Sue "The Nomad" ibn Qumar](Sue)

@@ -16,9 +16,9 @@ Derived Stats:
 
 | **Skills**            | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                  | ----     | ---:   | ---:      | ---:      |
-| Combat Sense          | INT      |  39/50 |         9 |        12 |
-| Authority             | COOL     |   5/10 |         1 |        10 |
-| Interfacing           | INT      |    5/5 |    LOCKED |           |
+| Combat Sense          | INT      |  45/50 |         9 |        12 |
+| Authority             | COOL     |   9/10 |         1 |        10 |
+| Interfacing           | INT      |    6/5 |    LOCKED |           |
 | Endurance             | BODY     |   1/25 |         4 |        12 |
 | Intimidate            | COOL     |   2/15 |         2 |        11 |
 | Resist Torture/Drugs  | COOL     |        |         2 |        11 |
@@ -31,11 +31,11 @@ Derived Stats:
 | Dodge & Escape        | REF      |   3/15 |         2 |        11 |
 | Handgun               | REF      |        |         6 |   15 (17) |
 | Heavy Weapons         | REF      |        |         2 |   11 (13) |
-| Martial Arts (BJJ)    | REF      |  19/45 |         8 |        17 |
+| Martial Arts (BJJ)    | REF      |  21/45 |         8 |        17 |
 | Melee                 | REF      |   9/15 |         2 |        11 |
 | Motorcycle            | REF      |  11/40 |         7 |   16 (18) |
-| Rifle                 | REF      |   9/25 |         4 |   13 (15) |
-| Stealth               | REF      |   7/15 |         2 |        11 |
+| Rifle                 | REF      |  12/25 |         4 |   13 (15) |
+| Stealth               | REF      |  10/15 |         2 |        11 |
 | SMG                   | REF      |        |         2 |   11 (13) |
 | CyberTech             | TECH     |   8/15 |         2 |         4 |
 | First Aid             | TECH     |        |         3 |         5 |

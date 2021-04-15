@@ -24,6 +24,7 @@ Table of Contents
   * [Skill Modifications and Clarifications](#skill-modifications-and-clarifications)
     * [Personal Grooming](#personal-grooming)
     * [Human Perception](#human-perception)
+    * [Interrogation](#interrogation)
     * [Mathematics](#mathematics)
     * [Physics](#physics)
     * [Pick Pocket](#pick-pocket)
@@ -280,6 +281,14 @@ The score obtained on an EMP + Human Perception roll can give an indication of h
 * 20-24: Narrow it down to the brackets 0-10, 11-20, 21-30, ..., 91-100.
 * 25-29: 0-5, 6-10, 11-15, ..., 91-95, 96-100.
 * 30+: You got it pretty spot on.
+
+
+### Interrogation
+
+Interrogation should be a long process involving multiple skills such as Intimidation/Authority, Persuasion and Human Perception.
+Thus, the Interrogation skill should be more about formulating a strategy for eliciting truth from a target, while other skills should be tactically deployed to enact the strategy.
+
+TODO: finish this off
 
 
 ### Mathematics

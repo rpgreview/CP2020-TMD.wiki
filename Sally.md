@@ -3,7 +3,7 @@ Branca Maria (Sally)
 
 | **Role**  | **Age** | **Ethnic origin** | **Gender**  |
 | :---:     | :---:   | :---:             | :---:       |
-| Netrunner |         | Portuguese        | F           |
+| Netrunner | 25      | Portuguese        | F           |
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
@@ -18,7 +18,7 @@ Derived Stats:
 | **Skill**               | **Stat**  | **IP** | **Rank**  | **Total** |
 | ----                    | :---:     | ---:   | ---:      | ---:      |
 | Interface               | INT       |    MAX |        10 |        20 |
-| Authority               | COOL      |   8/10 |         1 |        11 |
+| Authority               | COOL      |   2/15 |         2 |        13 |
 | Endurance               | BODY      |    1/5 |         0 |     5 (7) |
 | Intimidate              | COOL      |        |         2 |        12 |
 | Oratory                 | COOL      |        |         3 |        13 |
@@ -27,26 +27,26 @@ Derived Stats:
 | Human Perception        | EMP       |   1/10 |         1 |     6 (4) |
 | Leadership              | EMP       |    2/5 |         0 |     5 (3) |
 | Persuasion              | EMP       |        |         2 |     5 (3) |
-| Awareness/Notice        | INT       |  35/45 |         8 |   18 (20) |
+| Awareness/Notice        | INT       |  39/45 |         8 |   18 (20) |
 | Composition             | INT       |        |         7 |        17 |
-| Cyberculture            | INT       |   6/20 |         3 |        13 |
+| Cyberculture            | INT       |  10/20 |         3 |        13 |
 | Hide/Evade              | INT       |   7/30 |         5 |        15 |
-| Library Search          | INT       |  12/40 |         7 |        17 |
+| Library Search          | INT       |  15/40 |         7 |        17 |
 | Literature & Criticism  | INT       |        |         3 |        13 |
-| Mathematics             | INT       |   2/28 |         7 |        17 |
+| Mathematics             | INT       |   6/28 |         7 |        17 |
 | Physics                 | INT       |   3/11 |         2 |        12 |
 | Programming             | INT       |   5/14 |         3 |        13 |
 | Shadow/Track            | INT       |    4/5 |         0 |        10 |
 | Athletics               | REF       |   0/10 |         1 |        11 |
 | Dodge                   | REF       |    2/5 |         0 |        10 |
-| Handgun                 | REF       |   3/20 |         3 |   13 (16) |
+| Handgun                 | REF       |   5/20 |         3 |   13 (16) |
 | Martial Arts: Boxing    | REF       |   4/20 |         3 |        13 |
 | Martial Arts: Judo      | REF       |   3/20 |         3 |        13 |
 | Motorcycle              | REF       |   8/20 |         3 |   13 (15) |
 | Pilot (Gyro)            | REF       |    2/5 |         0 |        10 |
-| Stealth                 | REF       |  10/20 |         3 |        13 |
+| Stealth                 | REF       |  13/20 |         3 |        13 |
 | Mechanics               | TECH      |    3/5 |         0 |         6 |
-| Systems Admin           | TECH      |   1/14 |         3 |         9 |
+| Systems Admin           | TECH      |   4/14 |         3 |         9 |
 
 
 Gear

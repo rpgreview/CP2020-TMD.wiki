@@ -17,24 +17,24 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Authority                   | COOL     |    MAX |        10 |        15 |
-| Interfacing                 | INT      |    7/5 |    LOCKED |           |
+| Interfacing                 | INT      |    8/5 |    LOCKED |           |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
 | Posing & Making an Entrance | ATTR     |    3/5 |         0 |         4 |
 | Endurance                   | BODY     |    1/5 |         0 |         5 |
 | Interrogation               | COOL     |        |         8 |        13 |
 | Streetwise                  | COOL     |   6/20 |         3 |         8 |
-| Human Perception            | EMP      |  19/30 |         5 |   13 (12) |
-| Leadership                  | EMP      |    1/5 |         0 |     8 (7) |
+| Human Perception            | EMP      |  21/30 |         5 |   13 (12) |
+| Leadership                  | EMP      |    3/5 |         0 |     8 (7) |
 | Social                      | EMP      |    2/5 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |  12/25 |         4 |        12 |
+| Awareness/Notice            | INT      |  16/25 |         4 |        12 |
 | Hide/Evade                  | INT      |    4/5 |         0 |         8 |
-| Law & Criminology           | INT      |   7/25 |         4 |        12 |
+| Law & Criminology           | INT      |   9/25 |         4 |        12 |
 | Library Search              | INT      |  11/40 |         7 |        15 |
 | Literature & Criticism      | INT      |   5/10 |         1 |         9 |
 | Mathematics                 | INT      |        |         3 |        11 |
 | Shadow/Track                | INT      |        |         4 |        12 |
 | Spanish                     | INT      |        |         2 |        10 |
-| Athletics                   | REF      |    2/5 |         0 |         8 |
+| Athletics                   | REF      |   0/10 |         1 |         9 |
 | Dance                       | REF      |        |         1 |         9 |
 | Dodge                       | REF      |   2/35 |         6 |        14 |
 | Handgun                     | REF      |  11/40 |         7 |        15 |
