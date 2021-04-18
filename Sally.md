@@ -18,7 +18,7 @@ Derived Stats:
 | **Skill**               | **Stat**  | **IP** | **Rank**  | **Total** |
 | ----                    | :---:     | ---:   | ---:      | ---:      |
 | Interface               | INT       |    MAX |        10 |        20 |
-| Authority               | COOL      |   2/15 |         2 |        13 |
+| Authority               | COOL      |   3/15 |         2 |        13 |
 | Endurance               | BODY      |    1/5 |         0 |     5 (7) |
 | Intimidate              | COOL      |        |         2 |        12 |
 | Oratory                 | COOL      |        |         3 |        13 |
@@ -34,8 +34,8 @@ Derived Stats:
 | Library Search          | INT       |  15/40 |         7 |        17 |
 | Literature & Criticism  | INT       |        |         3 |        13 |
 | Mathematics             | INT       |   6/28 |         7 |        17 |
-| Physics                 | INT       |   3/11 |         2 |        12 |
-| Programming             | INT       |   5/14 |         3 |        13 |
+| Physics                 | INT       |   7/11 |         2 |        12 |
+| Programming             | INT       |   9/14 |         3 |        13 |
 | Shadow/Track            | INT       |    4/5 |         0 |        10 |
 | Athletics               | REF       |   0/10 |         1 |        11 |
 | Dodge                   | REF       |    2/5 |         0 |        10 |

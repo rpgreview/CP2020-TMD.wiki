@@ -17,8 +17,8 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Charismatic Leadership      | EMP      |  21/45 |         8 |        13 |
-| Authority                   | COOL     |   9/10 |         1 |         8 |
-| Interfacing                 | INT      |    6/5 |    LOCKED |           |
+| Authority                   | COOL     |   0/15 |         2 |         9 |
+| Interfacing                 | INT      |    7/5 |    LOCKED |           |
 | Swimming                    | BODY     |        |         1 |         7 |
 | Personal Grooming           | ATTR     |   4/25 |         4 |        11 |
 | Posing & Making an Entrance | ATTR     |   2/25 |         4 |        11 |

@@ -16,9 +16,9 @@ Derived Stats:
 
 | **Skills**            | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                  | ----     | ---:   | ---:      | ---:      |
-| Combat Sense          | INT      |  45/50 |         9 |        12 |
+| Combat Sense          | INT      |  46/50 |         9 |        12 |
 | Authority             | COOL     |   9/10 |         1 |        10 |
-| Interfacing           | INT      |    6/5 |    LOCKED |           |
+| Interfacing           | INT      |    7/5 |    LOCKED |           |
 | Endurance             | BODY     |   1/25 |         4 |        12 |
 | Intimidate            | COOL     |   2/15 |         2 |        11 |
 | Resist Torture/Drugs  | COOL     |        |         2 |        11 |

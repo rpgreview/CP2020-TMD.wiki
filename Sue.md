@@ -17,8 +17,8 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Family                      | EMP      |  20/35 |         6 |        11 |
-| Authority                   | COOL     |   3/15 |         2 |        10 |
-| Interfacing                 | INT      |    6/5 |    LOCKED |           |
+| Authority                   | COOL     |   4/15 |         2 |        10 |
+| Interfacing                 | INT      |    7/5 |    LOCKED |           |
 | Endurance                   | BODY     |   1/20 |         3 |        11 |
 | Strength Feat               | BODY     |        |         1 |         9 |
 | Swimming                    | BODY     |        |         1 |         9 |
@@ -30,12 +30,12 @@ Derived Stats:
 | Leadership                  | EMP      |   6/15 |         2 |         7 |
 | Awareness/Notice            | INT      |  31/40 |         7 |   14 (16) |
 | Hide/Evasion                | INT      |        |         3 |        10 |
-| Literature & Criticism      | INT      |   2/15 |         2 |         9 |
+| Literature & Criticism      | INT      |   6/15 |         2 |         9 |
 | Mathematics                 | INT      |        |         2 |         9 |
 | Wilderness Survival         | INT      |        |         4 |        11 |
 | Athletics                   | REF      |   2/20 |         3 |   11 (10) |
 | Dodge/Escape                | REF      |        |         4 |   12 (11) |
-| Drive                       | REF      |  10/30 |         5 |   13 (14) |
+| Drive                       | REF      |  14/30 |         5 |   13 (14) |
 | Martial Arts (Boxing)       | REF      |   4/30 |         5 |   13 (12) |
 | Martial Arts (Wrestling)    | REF      |   3/25 |         4 |   12 (11) |
 | Martial Arts (any)          |          |      3 |           |           |
