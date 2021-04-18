@@ -18,7 +18,7 @@ Derived Stats:
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Family                      | EMP      |  20/35 |         6 |        11 |
 | Authority                   | COOL     |   4/15 |         2 |        10 |
-| Interfacing                 | INT      |    7/5 |    LOCKED |           |
+| Interfacing                 | INT      |   2/10 |         1 |         9 |
 | Endurance                   | BODY     |   1/20 |         3 |        11 |
 | Strength Feat               | BODY     |        |         1 |         9 |
 | Swimming                    | BODY     |        |         1 |         9 |
@@ -81,6 +81,7 @@ Neuralware (1D6 + 2D3 + 7):
 * Interface Plugs
 * Vehicle Link
 * Smartgun Link
+* Cybermodem Link
 * Chipware Socket
 
 Chips:
@@ -103,7 +104,7 @@ Cyberoptic x2 (2x 2D6+4.5 = 4D6 + 9)
 
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
-| 43                      | 32                          | 68                      |
+| 44                      | 33                          | 67                      |
 
 Lifepath
 ----

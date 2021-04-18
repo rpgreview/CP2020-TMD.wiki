@@ -7,7 +7,7 @@ Hemia Te Tamira (Hemi)
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 8        | 9        | 1        | 5 (4)   | 4       | 9       | 2        | 9        | 8        |
+| 8        | 9        | 1        | 5 (3)   | 4       | 9       | 2        | 9        | 8        |
 
 Derived Stats:
 * Run 24
@@ -18,12 +18,12 @@ Derived Stats:
 | ----                  | ----     | ---:   | ---:      | ---:      |
 | Combat Sense          | INT      |  46/50 |         9 |        13 |
 | Authority             | COOL     |   9/10 |         1 |        10 |
-| Interfacing           | INT      |    7/5 |    LOCKED |           |
+| Interfacing           | INT      |   2/10 |         1 |         5 |
 | Endurance             | BODY     |   1/25 |         4 |        12 |
 | Intimidate            | COOL     |   2/15 |         2 |        11 |
 | Resist Torture/Drugs  | COOL     |        |         2 |        11 |
 | Streetwise            | COOL     |   3/10 |         1 |        10 |
-| Human Perception      | EMP      |   1/10 |         1 |     7 (6) |
+| Human Perception      | EMP      |   1/10 |         1 |     6 (4) |
 | Hide/Evade            | INT      |   9/15 |         2 |         6 |
 | Language: Tongan      | INT      |        |         7 |        11 |
 | Shadow/Track          | INT      |   5/15 |         2 |         6 |
@@ -69,6 +69,7 @@ Neuralware (2D6 + 1D6/2 + 5):
 * Speedware (Sanderistan) +3 inti 5Turns H.L. 1d6/2 Book CP2020 1600eb
 * Smartgun Link
 * Vehicle Link
+* Cybermodem Link
 * Interface Plugs
 
 Implants (3D6 + 2):
@@ -85,7 +86,7 @@ Bioware (1D6/2):
 
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
-| 26.5                    | 19                          | 81                      |
+| 27.5                    | 20.625                      | 79.375                  |
 
 Lifepath
 ----

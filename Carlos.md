@@ -17,7 +17,7 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Authority                   | COOL     |    MAX |        10 |        15 |
-| Interfacing                 | INT      |    9/5 |    LOCKED |           |
+| Interfacing                 | INT      |   4/10 |         1 |        10 |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
 | Posing & Making an Entrance | ATTR     |    3/5 |         0 |         4 |
 | Endurance                   | BODY     |    1/5 |         0 |         5 |
@@ -105,10 +105,11 @@ Misc:
 
 Neuralware Processor (1D6 + 1D6/2):
 * Chipware Socket: Weapons Tech (3), Posing & Making an Entrance (3)
+* Cybermodem Link
 
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
-| 4                       | 4                           | 96                      |
+| 5                       | 5                           | 95                      |
 
 Lifepath
 ----
