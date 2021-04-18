@@ -7,7 +7,7 @@ Hemia Te Tamira (Hemi)
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 8        | 9        | 1        | 5 (4)   | 3       | 9       | 2        | 9        | 8        |
+| 8        | 9        | 1        | 5 (4)   | 4       | 9       | 2        | 9        | 8        |
 
 Derived Stats:
 * Run 24
@@ -16,7 +16,7 @@ Derived Stats:
 
 | **Skills**            | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                  | ----     | ---:   | ---:      | ---:      |
-| Combat Sense          | INT      |  46/50 |         9 |        12 |
+| Combat Sense          | INT      |  46/50 |         9 |        13 |
 | Authority             | COOL     |   9/10 |         1 |        10 |
 | Interfacing           | INT      |    7/5 |    LOCKED |           |
 | Endurance             | BODY     |   1/25 |         4 |        12 |
@@ -24,9 +24,9 @@ Derived Stats:
 | Resist Torture/Drugs  | COOL     |        |         2 |        11 |
 | Streetwise            | COOL     |   3/10 |         1 |        10 |
 | Human Perception      | EMP      |   1/10 |         1 |     7 (6) |
-| Hide/Evade            | INT      |   9/15 |         2 |         5 |
-| Language: Tongan      | INT      |        |         7 |        10 |
-| Shadow/Track          | INT      |   5/15 |         2 |         5 |
+| Hide/Evade            | INT      |   9/15 |         2 |         6 |
+| Language: Tongan      | INT      |        |         7 |        11 |
+| Shadow/Track          | INT      |   5/15 |         2 |         6 |
 | Athletics             | REF      |   2/15 |         2 |        11 |
 | Dodge & Escape        | REF      |   3/15 |         2 |        11 |
 | Handgun               | REF      |        |         6 |   15 (17) |

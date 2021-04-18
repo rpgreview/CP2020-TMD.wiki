@@ -7,7 +7,7 @@ Sue "The Nomad" ibn Qamar
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 8        | 8        | 7        | 8 (5)   | 7       | 8 (7)   | 8        | 9        | 7        |
+| 8        | 8        | 7        | 8 (5)   | 8       | 8 (7)   | 8        | 9        | 7        |
 
 Derived Stats:
 * Run 21
@@ -28,11 +28,11 @@ Derived Stats:
 | Animal Handling             | EMP      |        |         2 |         7 |
 | Human Perception            | EMP      |   9/25 |         4 |         9 |
 | Leadership                  | EMP      |   6/15 |         2 |         7 |
-| Awareness/Notice            | INT      |  31/40 |         7 |   14 (16) |
-| Hide/Evasion                | INT      |        |         3 |        10 |
-| Literature & Criticism      | INT      |   6/15 |         2 |         9 |
-| Mathematics                 | INT      |        |         2 |         9 |
-| Wilderness Survival         | INT      |        |         4 |        11 |
+| Awareness/Notice            | INT      |  31/40 |         7 |   15 (17) |
+| Hide/Evasion                | INT      |        |         3 |        11 |
+| Literature & Criticism      | INT      |   6/15 |         2 |        10 |
+| Mathematics                 | INT      |        |         2 |        10 |
+| Wilderness Survival         | INT      |        |         4 |        12 |
 | Athletics                   | REF      |   2/20 |         3 |   11 (10) |
 | Dodge/Escape                | REF      |        |         4 |   12 (11) |
 | Drive                       | REF      |  14/30 |         5 |   13 (14) |

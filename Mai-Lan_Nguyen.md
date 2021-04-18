@@ -7,7 +7,7 @@ Mai-Lan Nguyễn
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 7        | 7        | 7        | 9 (5)   | 5       | 9       | 8        | 9        | 6        |
+| 7        | 8        | 7        | 9 (6)   | 5       | 9       | 8        | 9        | 6        |
 
 Derived Stats:
 * Run 18
@@ -16,21 +16,21 @@ Derived Stats:
 
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
-| Charismatic Leadership      | EMP      |  21/45 |         8 |        13 |
-| Authority                   | COOL     |   0/15 |         2 |         9 |
+| Charismatic Leadership      | EMP      |  21/45 |         8 |        14 |
+| Authority                   | COOL     |   0/15 |         2 |        10 |
 | Interfacing                 | INT      |    7/5 |    LOCKED |           |
 | Swimming                    | BODY     |        |         1 |         7 |
 | Personal Grooming           | ATTR     |   4/25 |         4 |        11 |
 | Posing & Making an Entrance | ATTR     |   2/25 |         4 |        11 |
 | Endurance                   | BODY     |    1/5 |         0 |         7 |
-| Intimidate                  | COOL     |        |         1 |         8 |
-| Resist Torture/Drugs        | COOL     |    4/5 |         0 |         7 |
-| Streetwise                  | COOL     |   8/25 |         4 |        11 |
-| Animal Handling             | EMP      |   1/10 |         1 |         6 |
-| Human Perception            | EMP      |  13/20 |         3 |         8 |
-| Persuasion                  | EMP      |   3/30 |         5 |        10 |
-| Seduction                   | EMP      |   4/25 |         4 |         9 |
-| Social                      | EMP      |   5/20 |         3 |         8 |
+| Intimidate                  | COOL     |        |         1 |         9 |
+| Resist Torture/Drugs        | COOL     |    4/5 |         0 |         8 |
+| Streetwise                  | COOL     |   8/25 |         4 |        12 |
+| Animal Handling             | EMP      |   1/10 |         1 |         7 |
+| Human Perception            | EMP      |  13/20 |         3 |         9 |
+| Persuasion                  | EMP      |   3/30 |         5 |        11 |
+| Seduction                   | EMP      |   4/25 |         4 |        10 |
+| Social                      | EMP      |   5/20 |         3 |         9 |
 | Awareness/Notice            | INT      |  29/35 |         6 |   11 (13) |
 | Composition                 | INT      |        |         5 |        10 |
 | Cyberculture                | INT      |        |         2 |         7 |
@@ -105,7 +105,7 @@ Cyberweapons (3D6+1):
 
 | **Humanity Cost (Raw)** | **Humanity Cost (Scaled)**  | **Humanity Remaining**  |
 | ----                    | ----                        | ----                    |
-| 43.5                    | 43.5                        | 56.5                    |
+| 43.5                    | 32.625                      | 67.375                  |
 
 
 Lifepath

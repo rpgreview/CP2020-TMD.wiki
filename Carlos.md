@@ -7,7 +7,7 @@ Javier 'Carlos' Hernandes
 
 | **BODY** | **COOL** | **ATTR** | **EMP** | **INT** | **REF** | **TECH** | **LUCK** | **MOVE** |
 | ----     | ----     | ----     | ----    | ----    | ----    | ----     | ----     | ----     |
-| 5        | 5        | 4        | 8 (7)   | 8       | 8       | 4        | 5        | 4        |
+| 5        | 5        | 4        | 8 (7)   | 9       | 8       | 4        | 5        | 4        |
 
 Derived Stats:
 * Run 12
@@ -26,14 +26,14 @@ Derived Stats:
 | Human Perception            | EMP      |  21/30 |         5 |   13 (12) |
 | Leadership                  | EMP      |    3/5 |         0 |     8 (7) |
 | Social                      | EMP      |    2/5 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |  16/25 |         4 |        12 |
-| Hide/Evade                  | INT      |    4/5 |         0 |         8 |
-| Law & Criminology           | INT      |   9/25 |         4 |        12 |
-| Library Search              | INT      |  11/40 |         7 |        15 |
-| Literature & Criticism      | INT      |   5/10 |         1 |         9 |
-| Mathematics                 | INT      |        |         3 |        11 |
-| Shadow/Track                | INT      |        |         4 |        12 |
-| Spanish                     | INT      |        |         2 |        10 |
+| Awareness/Notice            | INT      |  16/25 |         4 |        13 |
+| Hide/Evade                  | INT      |    4/5 |         0 |         9 |
+| Law & Criminology           | INT      |   9/25 |         4 |        13 |
+| Library Search              | INT      |  11/40 |         7 |        16 |
+| Literature & Criticism      | INT      |   5/10 |         1 |        10 |
+| Mathematics                 | INT      |        |         3 |        12 |
+| Shadow/Track                | INT      |        |         4 |        13 |
+| Spanish                     | INT      |        |         2 |        11 |
 | Athletics                   | REF      |   0/10 |         1 |         9 |
 | Dance                       | REF      |        |         1 |         9 |
 | Dodge                       | REF      |   2/35 |         6 |        14 |
