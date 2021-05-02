@@ -26,6 +26,7 @@ Derived Stats:
 | Human Perception      | EMP      |   1/10 |         1 |     6 (4) |
 | Hide/Evade            | INT      |   9/15 |         2 |         6 |
 | Language: Tongan      | INT      |        |         7 |        11 |
+| Literature & Criticism| INT      |    2/5 |         0 |         4 |
 | Shadow/Track          | INT      |   5/15 |         2 |         6 |
 | Athletics             | REF      |   2/15 |         2 |        11 |
 | Dodge & Escape        | REF      |   3/15 |         2 |        11 |

@@ -31,10 +31,10 @@ Derived Stats:
 | Composition             | INT       |        |         7 |        17 |
 | Cyberculture            | INT       |  10/20 |         3 |        13 |
 | Hide/Evade              | INT       |   7/30 |         5 |        15 |
-| Library Search          | INT       |  15/40 |         7 |        17 |
+| Library Search          | INT       |  20/40 |         7 |        17 |
 | Literature & Criticism  | INT       |        |         3 |        13 |
 | Mathematics             | INT       |   6/28 |         7 |        17 |
-| Physics                 | INT       |   7/11 |         2 |        12 |
+| Physics                 | INT       |   2/13 |         3 |        13 |
 | Programming             | INT       |   9/14 |         3 |        13 |
 | Shadow/Track            | INT       |    4/5 |         0 |        10 |
 | Athletics               | REF       |   0/10 |         1 |        11 |

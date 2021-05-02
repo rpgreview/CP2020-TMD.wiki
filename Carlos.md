@@ -24,14 +24,15 @@ Derived Stats:
 | Interrogation               | COOL     |        |         8 |        13 |
 | Streetwise                  | COOL     |   6/20 |         3 |         8 |
 | Human Perception            | EMP      |  21/30 |         5 |   13 (12) |
-| Leadership                  | EMP      |    3/5 |         0 |     8 (7) |
+| Leadership                  | EMP      |   0/10 |         1 |     9 (8) |
 | Social                      | EMP      |    2/5 |         0 |     8 (7) |
 | Awareness/Notice            | INT      |  16/25 |         4 |        13 |
 | Hide/Evade                  | INT      |    4/5 |         0 |         9 |
 | Law & Criminology           | INT      |   9/25 |         4 |        13 |
-| Library Search              | INT      |  11/40 |         7 |        16 |
+| Library Search              | INT      |  15/40 |         7 |        16 |
 | Literature & Criticism      | INT      |   5/10 |         1 |        10 |
 | Mathematics                 | INT      |        |         3 |        12 |
+| Physics                     | INT      |    0/8 |         1 |        10 |
 | Shadow/Track                | INT      |        |         4 |        13 |
 | Spanish                     | INT      |        |         2 |        11 |
 | Athletics                   | REF      |   0/10 |         1 |         9 |

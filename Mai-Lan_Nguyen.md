@@ -38,7 +38,9 @@ Derived Stats:
 | Know Language: Cantonese    | INT      |        |         1 |         6 |
 | Know Language: French       | INT      |        |         1 |         6 |
 | Law & Criminology           | INT      |        |         1 |         6 |
+| Library Search              | INT      |    2/5 |         0 |         5 |
 | Literature & Criticism      | INT      |   1/20 |         3 |         8 |
+| Physics                     | INT      |    3/5 |         0 |         5 |
 | Athletics                   | REF      |   3/15 |         2 |        11 |
 | Dance                       | REF      |   4/15 |         2 |        11 |
 | Driving                     | REF      |   1/10 |         1 |        10 |
