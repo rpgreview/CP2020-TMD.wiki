@@ -17,7 +17,7 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Authority                   | COOL     |    MAX |        10 |        15 |
-| Interfacing                 | INT      |   4/10 |         1 |        10 |
+| Interfacing                 | INT      |   8/10 |         1 |        10 |
 | Personal Grooming           | ATTR     |        |         3 |         7 |
 | Posing & Making an Entrance | ATTR     |    3/5 |         0 |         4 |
 | Endurance                   | BODY     |    1/5 |         0 |         5 |
@@ -26,7 +26,7 @@ Derived Stats:
 | Human Perception            | EMP      |  21/30 |         5 |   13 (12) |
 | Leadership                  | EMP      |   0/10 |         1 |     9 (8) |
 | Social                      | EMP      |    2/5 |         0 |     8 (7) |
-| Awareness/Notice            | INT      |  16/25 |         4 |        13 |
+| Awareness/Notice            | INT      |  22/25 |         4 |        13 |
 | Hide/Evade                  | INT      |    4/5 |         0 |         9 |
 | Law & Criminology           | INT      |   9/25 |         4 |        13 |
 | Library Search              | INT      |  15/40 |         7 |        16 |
@@ -46,7 +46,7 @@ Derived Stats:
 | Melee                       | REF      |        |         3 |        11 |
 | Motorcycle                  | REF      |  12/20 |         3 |        11 |
 | Rifle                       | REF      |        |         5 |        13 |
-| Stealth                     | REF      |   0/10 |         1 |         9 |
+| Stealth                     | REF      |   5/10 |         1 |         9 |
 | Mechanics                   | TECH     |  13/25 |         4 |         8 |
 
 

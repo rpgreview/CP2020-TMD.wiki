@@ -18,16 +18,17 @@ Derived Stats:
 | **Skill**               | **Stat**  | **IP** | **Rank**  | **Total** |
 | ----                    | :---:     | ---:   | ---:      | ---:      |
 | Interface               | INT       |    MAX |        10 |        20 |
-| Authority               | COOL      |   3/15 |         2 |        13 |
+| Authority               | COOL      |   4/15 |         2 |        13 |
 | Endurance               | BODY      |    1/5 |         0 |     5 (7) |
 | Intimidate              | COOL      |        |         2 |        12 |
 | Oratory                 | COOL      |        |         3 |        13 |
 | Resist Torture/drugs    | COOL      |        |         3 |        13 |
 | Streetwise              | COOL      |   9/20 |         3 |        13 |
+| Psionics                | COOL/EMP  |   0/10 |         1 | 11/ 6 (4) |
 | Human Perception        | EMP       |   1/10 |         1 |     6 (4) |
 | Leadership              | EMP       |    2/5 |         0 |     5 (3) |
 | Persuasion              | EMP       |        |         2 |     5 (3) |
-| Awareness/Notice        | INT       |  39/45 |         8 |   18 (20) |
+| Awareness/Notice        | INT       |   0/50 |         9 |   19 (21) |
 | Composition             | INT       |        |         7 |        17 |
 | Cyberculture            | INT       |  10/20 |         3 |        13 |
 | Hide/Evade              | INT       |   7/30 |         5 |        15 |

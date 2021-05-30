@@ -17,8 +17,8 @@ Derived Stats:
 | **Skills**                  | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                        | ----     | ---:   | ---:      | ---:      |
 | Charismatic Leadership      | EMP      |  21/45 |         8 |        14 |
-| Authority                   | COOL     |   0/15 |         2 |        10 |
-| Interfacing                 | INT      |    7/5 |    LOCKED |           |
+| Authority                   | COOL     |   1/15 |         2 |        10 |
+| Interfacing                 | INT      |    8/5 |    LOCKED |           |
 | Swimming                    | BODY     |        |         1 |         7 |
 | Personal Grooming           | ATTR     |   4/25 |         4 |        11 |
 | Posing & Making an Entrance | ATTR     |   2/25 |         4 |        11 |
@@ -47,7 +47,7 @@ Derived Stats:
 | Handgun                     | REF      |   7/15 |         2 |        11 |
 | Martial Arts (Tae Kwon Do)  | REF      |   5/60 |         3 |        12 |
 | Motorcycle                  | REF      |  10/20 |         3 |        12 |
-| Stealth                     | REF      |   6/15 |         2 |        11 |
+| Stealth                     | REF      |  11/15 |         2 |        11 |
 | Photo & Film                | TECH     |    1/5 |         0 |         8 |
 | Pick Pocket                 | TECH     |        |         3 |        11 |
 | Play Instrument             | TECH     |   4/30 |         5 |        13 |

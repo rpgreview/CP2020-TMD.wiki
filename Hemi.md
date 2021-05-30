@@ -17,8 +17,8 @@ Derived Stats:
 | **Skills**              | **Stat** | **IP** | **Rank**  | **Total** |
 | ----                    | ----     | ---:   | ---:      | ---:      |
 | Combat Sense            | INT      |  46/50 |         9 |        13 |
-| Authority               | COOL     |   9/10 |         1 |        10 |
-| Interfacing             | INT      |   2/10 |         1 |         5 |
+| Authority               | COOL     |   0/15 |         2 |        11 |
+| Interfacing             | INT      |   3/10 |         1 |         5 |
 | Endurance               | BODY     |   1/25 |         4 |        12 |
 | Intimidate              | COOL     |   2/15 |         2 |        11 |
 | Resist Torture/Drugs    | COOL     |        |         2 |        11 |
@@ -36,7 +36,7 @@ Derived Stats:
 | Melee                   | REF      |   9/15 |         2 |        11 |
 | Motorcycle              | REF      |  11/40 |         7 |   16 (18) |
 | Rifle                   | REF      |  12/25 |         4 |   13 (15) |
-| Stealth                 | REF      |  10/15 |         2 |        11 |
+| Stealth                 | REF      |   0/20 |         3 |        12 |
 | SMG                     | REF      |        |         2 |   11 (13) |
 | CyberTech               | TECH     |   8/15 |         2 |         4 |
 | First Aid               | TECH     |        |         3 |         5 |

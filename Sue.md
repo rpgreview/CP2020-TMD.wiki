@@ -24,7 +24,7 @@ Derived Stats:
 | Swimming                    | BODY     |        |         1 |         9 |
 | Resist Torture/Drugs        | COOL     |    4/5 |         0 |         8 | 
 | Streetwise                  | COOL     |   0/10 |         1 |         9 |
-| Psionics (requires aug)     | COOL/EMP |   1/10 |         1 | 8 / 8 (5) |
+| Psionics                    | COOL/EMP |   1/10 |         1 | 8 / 8 (5) |
 | Animal Handling             | EMP      |        |         2 |         7 |
 | Human Perception            | EMP      |   9/25 |         4 |         9 |
 | Leadership                  | EMP      |   6/15 |         2 |         7 |
